@@ -14,9 +14,13 @@
 
   // reactions
   function who() { var w = ls('md-fb-who') || ''; if (!/^[A-Za-z0-9_-]{8,64}$/.test(w)) { w = ''; var a = new Uint8Array(16); crypto.getRandomValues(a); a.forEach(function (n) { w += ('0' + n.toString(16)).slice(-2) }); ls('md-fb-who', w) } return w }
+  var ANT = ls('lab-ant'); if (/^#[0-9a-f]{6}$/.test(ANT || '')) H.style.setProperty('--ant', ANT)
+  function no() { var s = 0, w = who(); for (var i = 0; i < w.length; i++) s = (s * 31 + w.charCodeAt(i)) % 9000; return 1000 + s }
   function page() { var p = location.pathname + '?lang=' + H.dataset.l, v = ls('lab-via'); return v ? p + '&via=' + v : p }
-  function send(item, o) { o.item = item; o.page = page(); o.lang = H.dataset.l === 'th' ? 'th' : 'en'; o.who = who(); return fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(o) }).then(function (r) { return r.json() }).then(function (j) { if (!j.ok) throw j; return j }) }
+  function send(item, o) { o.item = item; o.page = page(); o.lang = H.dataset.l === 'th' ? 'th' : 'en'; o.who = who(); return fetch(API, { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify(o) }).then(function (r) { return r.json() }).then(function (j) { if (!j.ok) throw j; return j }) }
   function phone() { var m = (navigator.userAgent.match(/Android [\d.]+(; [^;)]+)?|iPhone OS [\d_]+/) || navigator.userAgent.match(/Mac OS X [\d_]+|Windows NT [\d.]+|Linux/)), c = navigator.userAgent.match(/(Chrome|Firefox|Version)\/[\d]+/); return [m && m[0].replace('; ', ' '), c && c[0].replace('/', ' '), innerWidth + '×' + innerHeight].filter(Boolean).join(', ') }
+  if (q.get('via') && ls('lab-via') === q.get('via') && ls('lab-in') !== q.get('via')) { ls('lab-in', q.get('via')); send('lab:in', { x: 1 }).catch(function () {}) }
+  function tried(id, v) { if (v !== undefined) ls('lab-t:' + id, v); return ls('lab-t:' + id) }
   var R = $('[data-react]')
   if (R) {
     var id = R.dataset.react, f = $('.note', R), w = $('.with', R), ok = $('.ok', R), cur = ls('lab-r:' + id) || ''
@@ -28,6 +32,7 @@
         cur = now; ls('lab-r:' + id, cur); paint(); ok.hidden = true
         if (old) send('lab:' + id + ':' + old, { x: 0 }).catch(function () {})
         if (now) send('lab:' + id + ':' + now, { x: 1 }).catch(function () {})
+        if (now && $('[data-ver]')) tried(id, $('[data-ver]').dataset.ver)
         f.hidden = w.hidden = !now
         if (now) $('i', w).textContent = phone()
       }
@@ -40,7 +45,7 @@
   }
 
   // share
-  $$('[data-share]').forEach(function (b) { b.onclick = function () { var u = location.href.split('?')[0].split('#')[0]; if (navigator.share) navigator.share({ title: D.title, url: u }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { b.classList.add('did'); b.style.background = '#8fd6a8'; setTimeout(function () { b.style.background = '' }, 1200) }) } })
+  $$('[data-share]').forEach(function (b) { b.onclick = function () { var u = location.href.split('?')[0].split('#')[0] + (have() ? '?via=ant-' + no() : ''); if (navigator.share) navigator.share({ title: D.title, url: u }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { b.classList.add('did'); b.style.background = '#8fd6a8'; setTimeout(function () { b.style.background = '' }, 1200) }) } })
 
   // the ant goes back to the index already in memory, shelf and scroll as they were
   var home = $('.ib.home')
@@ -54,9 +59,73 @@
 
   // the key
   function have() { return ls('lab-key') === '1' }
-  function keyed() { $$('[data-key]').forEach(function (e) { e.toggleAttribute('data-have', have()); if (e.matches('li')) e.classList.toggle('done', have()) }); var n = $('#badgeno'); if (n) { var s = 0, w = who(); for (var i = 0; i < w.length; i++) s = (s * 31 + w.charCodeAt(i)) % 9000; n.textContent = '№ ' + (1000 + s) } }
-  $$('[data-takekey]').forEach(function (a) { a.addEventListener('click', function () { ls('lab-key', '1'); setTimeout(keyed, 400) }) })
+  function keyed() { $$('[data-key]').forEach(function (e) { e.toggleAttribute('data-have', have()); if (e.matches('li')) e.classList.toggle('done', have()) }); $$('[data-haskey]').forEach(function (e) { e.hidden = !have() }); $$('[data-nokey]').forEach(function (e) { e.hidden = have() }); var n = $('#badgeno'); if (n) n.textContent = '№ ' + no(); if (have()) toybox() }
+  $$('[data-takekey]').forEach(function (a) { a.addEventListener('click', function () { if (!have()) send('lab:key:take', { x: 1 }).catch(function () {}); ls('lab-key', '1'); setTimeout(keyed, 400) }) })
+
+  // key holders: paint, pass, back room
+  var paints = $$('[data-ant]')
+  function painted() { paints.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.ant === (ls('lab-ant') || '#c13a2e')) }) }
+  paints.forEach(function (b) { b.onclick = function () { ls('lab-ant', b.dataset.ant); H.style.setProperty('--ant', b.dataset.ant); painted() } }); painted()
+  var pass = $('[data-pass]')
+  if (pass) pass.onclick = function () {
+    var v = $('.badge'), c = D.createElement('canvas'), g = c.getContext('2d'), im = new Image(), k = v.cloneNode(true); c.width = 1260; c.height = 630
+    $$('text', k).forEach(function (t) { t.remove() }); k.setAttribute('width', 1260); k.setAttribute('height', 630); k.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    var x = new XMLSerializer().serializeToString(k).replace(/var\(--ant,\s*#c13a2e\)/g, ls('lab-ant') || '#c13a2e')
+    im.onload = function () {
+      g.drawImage(im, 0, 0); var f = 'Chonburi,"Noto Sans Myanmar",Padauk,serif'; g.fillStyle = '#fff'; g.font = '72px ' + f; g.fillText('Mot Dang Labs', 78, 150)
+      g.fillStyle = '#2a1e16'; g.font = '75px ' + f; g.fillText({ en: 'Lab ant', th: 'มดแล็บ', my: 'ပုရွက်ဆိတ်' }[H.dataset.l], 642, 336); g.font = '114px ' + f; g.fillText('№ ' + no(), 642, 474)
+      c.toBlob(function (b) { var n = 'lab-ant-' + no() + '.png', fl = window.File && new File([b], n, { type: 'image/png' }); if (fl && navigator.canShare && navigator.canShare({ files: [fl] }) && /Android|iPhone/.test(navigator.userAgent)) return navigator.share({ files: [fl] }).catch(function () {}); var a = D.createElement('a'); a.href = URL.createObjectURL(b); a.download = n; D.body.appendChild(a); a.click(); a.remove() })
+    }
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(x)
+  }
+  var box = $('.toybox'), boxed = 0
+  function toybox() {
+    if (!box || boxed) return; boxed = 1
+    var fs = $$('figure', box), at = 0, s = D.createElement('script'); s.src = box.dataset.src
+    function go(d) { fs[at].hidden = true; $('canvas', fs[at])._on = false; at = (at + d + fs.length) % fs.length; fs[at].hidden = false; var c = $('canvas', fs[at]); c._on = true; if (!c._made) { c._made = 1; LabToys([c]) } }
+    s.onload = function () { $$('[data-step]', box).forEach(function (b) { b.onclick = function () { go(+b.dataset.step) } }); go(0) }; D.body.appendChild(s)
+  }
   keyed()
+
+  // the key page: an app already tried at this version moves down, a newer one comes back up
+  var done = $('#done')
+  if (done) {
+    $$('#now .app').forEach(function (a) { var t = tried(a.dataset.app); if (t === a.dataset.v) $('.apps', done).appendChild(a); else if (t) a.classList.add('again') })
+    done.hidden = !$('.app', done); var nw = $('#now'); if (nw) nw.hidden = !$('.app', nw)
+  }
+  if (location.hash === '#app' && $('#apk')) $('#apk').showModal()
+
+  // buying: Hongdam's shop takes the order, and is told which link brought the buyer
+  function src() { var v = ls('lab-via'); return 'labs' + (v ? '.' + v : '') }
+  $$('[data-buy]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      send('lab:' + a.dataset.buy + ':buy', { x: 1 }).catch(function () {})
+      try { var u = new URL(a.href); if (u.host === 'hongdam.net') { if (H.dataset.l !== 'en' && !/^\/(th|my)\//.test(u.pathname)) u.pathname = '/' + H.dataset.l + u.pathname; u.searchParams.set('utm_source', src()); a.href = u.href } } catch (e) {}
+    })
+  })
+  var dlg = $('#ask')
+  if (dlg) {
+    var form = $('form', dlg), yes = $('.yes', dlg), cur2 = {}, key = ''
+    $$('[data-ask]').forEach(function (b) {
+      b.onclick = function () {
+        cur2 = { id: b.dataset.id, name: b.dataset.name, kind: b.dataset.ask, what: b.dataset.what }; key = ''
+        var t = $('[lang=' + H.dataset.l + ']', b); $('.aw', dlg).textContent = t ? t.textContent : b.textContent
+        var c = b.closest('article,dialog,.slab,body'), nm = c && $('h2 [lang=' + H.dataset.l + '],h1 [lang=' + H.dataset.l + ']', c); $('.an', dlg).textContent = cur2.id === 'labs' ? '' : (nm ? nm.textContent : cur2.name)
+        form.hidden = false; yes.hidden = true; $('.no', form).hidden = true; $$('dialog[open]').forEach(function (d) { d.close() }); dlg.showModal()
+      }
+    })
+    form.onsubmit = function (e) {
+      e.preventDefault(); var b = $('button', form), c = form.c.value.trim(), how = /@.+\./.test(c) ? 'email' : /^[+\d][\d\s()-]{6,}$/.test(c) ? 'phone' : 'line'
+      if (!key) { key = who().toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12) + Date.now().toString(36).slice(-8) }
+      var o = { service: 'Labs: ' + cur2.name + ' · ' + { buy: 'Buy', licence: 'Licence, own brand', commission: 'Commission', resell: 'Reseller' }[cur2.kind], message: (cur2.what ? cur2.what + '\n' : '') + form.m.value.trim(), reply: how, page: location.pathname, lang: H.dataset.l, via: src(), k: key }; o[how] = c
+      b.disabled = true; $('.no', form).hidden = true
+      fetch('https://hongdam.net/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(o) }).then(function (r) { return r.json() }).then(function (j) {
+        if (!j.ok) throw j; $('.to', yes).textContent = c; $('.rf', yes).textContent = j.ref || ''; form.hidden = true; yes.hidden = false; form.m.value = ''; key = ''
+        send('lab:' + cur2.id + ':ask', { x: 1 }).catch(function () {})
+      }).catch(function () { $('.no', form).hidden = false }).then(function () { b.disabled = false })
+    }
+  }
+  $$('[data-copy]').forEach(function (b) { b.onclick = function () { navigator.clipboard && navigator.clipboard.writeText($('span', b.parentNode).textContent).then(function () { b.style.background = '#8fd6a8'; setTimeout(function () { b.style.background = '' }, 1200) }) } })
 
   // index: drawers
   var cards = $$('.card')

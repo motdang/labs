@@ -14,5 +14,10 @@
   },
   "url": "https://nanobotco.github.io/arun/resilience/",
   "stage": "play",
-  "added": "2026-11-27"
+  "added": "2026-11-27",
+  "licence": "CC BY 4.0",
+  "with": [
+    "Marcus",
+    "Wai Tun"
+  ]
 }

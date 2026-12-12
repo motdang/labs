@@ -15,5 +15,32 @@
   "url": "https://sites.motdang.net/",
   "stage": "play",
   "added": "2026-10-15",
-  "embed": false
+  "embed": false,
+  "trade": {
+    "rank": 12,
+    "for": {
+      "en": "A page for a shop, made in one sitting.",
+      "th": "หน้าร้านออนไลน์ ทำเสร็จในรอบเดียว",
+      "my": "ဆိုင်စာမျက်နှာ၊ တစ်ခါတည်း အပြီး။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "We make it for you",
+          "th": "เราทำให้",
+          "my": "ကျွန်တော်တို့ လုပ်ပေးမယ်"
+        },
+        "card": "site",
+        "opt": "web-minisite"
+      },
+      {
+        "n": {
+          "en": "Sell pages yourself",
+          "th": "ขายหน้าร้านเอง",
+          "my": "ကိုယ်တိုင် ရောင်းမယ်"
+        },
+        "url": "https://sites.motdang.net/sell"
+      }
+    ]
+  }
 }

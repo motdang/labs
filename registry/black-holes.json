@@ -17,5 +17,25 @@
   "added": "2026-09-22",
   "shot": {
     "y": 1760
-  }
+  },
+  "trade": {
+    "rank": 17,
+    "for": {
+      "en": "An explanation people can play with, about your own subject.",
+      "th": "คำอธิบายที่คนเล่นได้ ในเรื่องของคุณเอง",
+      "my": "သင့်အကြောင်းအရာကို လူတွေ ကစားပြီး နားလည်စေမယ့် ရှင်းလင်းချက်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "One like this, on your subject",
+          "th": "แบบนี้ ในเรื่องของคุณ",
+          "my": "ဒီလိုမျိုး၊ သင့်အကြောင်းအရာနဲ့"
+        },
+        "card": "interactive",
+        "opt": "explainer"
+      }
+    ]
+  },
+  "licence": "CC BY 4.0"
 }

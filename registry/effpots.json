@@ -22,5 +22,25 @@
     "en": "The app is US$5.55, paid once.",
     "th": "แอปราคา 5.55 ดอลลาร์สหรัฐ จ่ายครั้งเดียว",
     "my": "အက်ပ်က US$5.55၊ တစ်ခါပဲ ပေးရတယ်။"
-  }
+  },
+  "trade": {
+    "rank": 9,
+    "for": {
+      "en": "A heart trace on your phone, with a sensor kit you build yourself.",
+      "th": "กราฟหัวใจบนมือถือ กับชุดเซ็นเซอร์ที่ประกอบเอง",
+      "my": "ကိုယ်တိုင်ဆင်တဲ့ အာရုံခံကိရိယာနဲ့ ဖုန်းပေါ်က နှလုံးဂရပ်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "The app",
+          "th": "ตัวแอป",
+          "my": "အက်ပ်"
+        },
+        "price": "US$5.55",
+        "url": "https://effpots.nanobotco.workers.dev/"
+      }
+    ]
+  },
+  "licence": "Commercial"
 }

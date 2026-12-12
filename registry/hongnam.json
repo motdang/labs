@@ -16,16 +16,22 @@
   "stage": "play",
   "added": "2026-08-03",
   "android": {
-    "package": "net.motdang.app",
+    "package": "net.motdang.hongnam",
     "play": "none",
     "apk": "https://motdang.net/app/motdang-hongnam.apk",
-    "version": "1.1",
-    "minsdk": 26
+    "version": "1.3",
+    "minsdk": 26,
+    "since": "2026-12-12",
+    "try": {
+      "en": "Switch the internet off, then find the nearest toilet.",
+      "th": "ปิดเน็ต แล้วลองหาห้องน้ำที่ใกล้ที่สุด",
+      "my": "အင်တာနက်ပိတ်ပြီး အနီးဆုံး အိမ်သာကို ရှာကြည့်ပါ။"
+    }
   },
   "note": {
-    "en": "Shares its place on the phone with the Mot Dang app: one or the other.",
-    "th": "ใช้ที่เดียวกันกับแอปมดแดงในเครื่อง เลือกลงแอปใดแอปหนึ่ง",
-    "my": "မိုးဒန်အက်ပ်နဲ့ တစ်ခုတည်းသာ တင်လို့ရတယ်။"
+    "en": "Version 1.1 and older can go: 1.3 sits beside the Mot Dang app.",
+    "th": "รุ่น 1.1 ลบได้เลย รุ่น 1.3 อยู่คู่กับแอปมดแดงได้",
+    "my": "1.1 ဗားရှင်းကို ဖျက်လို့ရပြီ။ 1.3 က မိုးဒန်အက်ပ်နဲ့ အတူထားလို့ရတယ်။"
   },
   "pin": 11
 }

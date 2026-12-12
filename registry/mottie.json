@@ -13,5 +13,37 @@
     "my": "သင် တစ်ရေးအိပ်နေချိန် အီးမေးလ်ဖတ်ပေးမယ့် ပုရွက်ဆိတ်။"
   },
   "stage": "soon",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "trade": {
+    "rank": 8,
+    "for": {
+      "en": "A helper that reads the email, minds the calendar and answers in Thai or English.",
+      "th": "ผู้ช่วยที่อ่านอีเมล ดูแลปฏิทิน ตอบได้ทั้งไทยและอังกฤษ",
+      "my": "အီးမေးလ်ဖတ်၊ ပြက္ခဒိန်ထိန်း၊ ထိုင်းလို အင်္ဂလိပ်လို ဖြေပေးတဲ့ အကူ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "An assistant under your own name",
+          "th": "ผู้ช่วยในชื่อแบรนด์ของคุณ",
+          "my": "သင့်နာမည်နဲ့ လက်ထောက်"
+        },
+        "card": "ai-assistant",
+        "opt": "ai-whitelabel"
+      },
+      {
+        "n": {
+          "en": "Mottie for your team",
+          "th": "ม็อตตี้สำหรับทีมคุณ",
+          "my": "သင့်အဖွဲ့အတွက် မော့တီ"
+        },
+        "ask": "buy"
+      }
+    ]
+  },
+  "by": [
+    "Marcus",
+    "Nan Peacock"
+  ],
+  "licence": "All rights reserved"
 }

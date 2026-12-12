@@ -14,5 +14,55 @@
   },
   "url": "https://motdang.net/voight-kampff/",
   "stage": "play",
-  "added": "2026-09-26"
+  "added": "2026-09-26",
+  "trade": {
+    "rank": 2,
+    "for": {
+      "en": "Who reads your website: people, search engines, AI, scrapers.",
+      "th": "ใครอ่านเว็บคุณบ้าง คน เสิร์ชเอนจิน AI หรือบอทดูดข้อมูล",
+      "my": "သင့်ဝဘ်ကို ဘယ်သူဖတ်သလဲ၊ လူ၊ ရှာဖွေစက်၊ AI၊ ဘော့။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Machine Mirror, one site",
+          "th": "Machine Mirror หนึ่งเว็บ",
+          "my": "Machine Mirror ဝဘ်တစ်ခု"
+        },
+        "price": "US$249",
+        "ask": "buy",
+        "see": "https://vk.hongdam.net/"
+      },
+      {
+        "n": {
+          "en": "An investigation",
+          "th": "สืบสวนให้หนึ่งเรื่อง",
+          "my": "စုံစမ်းမှုတစ်ခု"
+        },
+        "price": "US$2,500",
+        "ask": "buy"
+      },
+      {
+        "n": {
+          "en": "Research membership",
+          "th": "สมาชิกงานวิจัย",
+          "my": "သုတေသန အသင်းဝင်"
+        },
+        "price": "US$2,500",
+        "per": "month",
+        "ask": "buy"
+      },
+      {
+        "n": {
+          "en": "Visitor counts, people and bots",
+          "th": "ยอดผู้เข้าเว็บ แยกคนกับบอท",
+          "my": "ဝင်ကြည့်သူစာရင်း၊ လူနဲ့ဘော့ ခွဲပြီး"
+        },
+        "card": "traffic",
+        "opt": "data-traffic",
+        "per": "month"
+      }
+    ]
+  },
+  "licence": "CC BY 4.0"
 }

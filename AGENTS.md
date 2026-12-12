@@ -37,7 +37,13 @@ A page that has no address yet goes in `play/<id>/index.html` with `"url": "play
 | `toy` | a working thumbnail from `src/toys.js` |
 | `embed` | `false` when the page opens on its own |
 | `note` | one fact a player needs, `en` `th` `my` |
-| `android` | `package`, `version`, `minsdk`, `apk` (a path here or an address), `play`: `none` `soon` `closed` `public` |
+| `android` | `package`, `version`, `minsdk`, `apk` (a path here or an address), `play`: `none` `soon` `closed` `public`, `since` (date of this version), `try` (one thing for a tester to do, `en` `th` `my`). Two entries cannot share a `package` |
+| `trade` | puts it in `/labs/shop/`: `rank`, `for` (who it is for), `offers` |
+| `by`, `with` | who invented it, when it is not Nan Peacock, and who built it alongside |
+| `licence`, `doi`, `repo` | shown on its page and in the record |
+| `early` | a date; until then only key holders see it, in the back room |
+
+An offer has `n` (`en` `th` `my`) and one of: `card` + `opt`, a Hongdam buy card and option, whose price is read from hongdam.net at every build; `url`; or `ask` (`buy` `licence` `commission` `resell`) with an optional `price`. Asking opens a form that goes to Hongdam's `/api/contact`, which makes a Team Wheel ticket and a mail.
 
 ## Android tests
 
@@ -45,17 +51,30 @@ Every tester is in one Google Group: `motdang-labs@googlegroups.com`. A new app 
 
 1. Play Console → the app → Closed testing → Testers → Google Groups → add the address → Save.
 2. Publishing overview → Submit for review.
-3. In the entry: `"play": "closed"`, with `"open": false` until Google has approved it.
+3. In the entry: `"play": "closed"`, and `"open": true` once Google has approved it.
 
-Its page then shows the three steps (key, join, install), and it appears on `/labs/key/`. `"play": "public"` turns that into a plain Google Play button. `labs.json` → `group.live` switches the key on.
+| shown | entry |
+|---|---|
+| Download | has an `apk` |
+| Test opening | `"play": "soon"`, or `closed` without `"open": true` |
+| Testing now | `"play": "closed", "open": true`. The page gives the three steps: key, join, install |
+| On Google Play | found by the daily check, or `"play": "public"` |
+
+`/labs/key/` lists what wants a tester now, what opens next, and what that phone has tried. A new `version` brings an app back to the top for people who tried the old one. `labs.json` → `group.live` switches the key on.
 
 ## What people said
 
-`python3 tools/labs.py feedback` prints notes and a tally of Love it / Boring / Confusing / Broken per invention. Items are `lab:<id>` for notes and `lab:<id>:love` and so on for taps. A link ending `?via=word` writes `via=word` beside each reaction that visitor leaves, for a campaign or a referral.
+`python3 tools/labs.py feedback` prints notes and a tally of Love it / Boring / Confusing / Broken per invention. Items are `lab:<id>` for notes and `lab:<id>:love` and so on for taps. A link ending `?via=word` writes `via=word` beside each reaction that visitor leaves, and follows them to Hongdam's orders and requests as `labs.word`. A key holder's Share button adds their own number, `?via=ant-4821`. `:buy` and `:ask` are taps on a price and requests sent.
+
+`python3 tools/labs.py report` counts people and machines apart: people from Cloudflare's page counter, which needs a browser that runs the page, and machines from the server's own log.
 
 ## What runs by itself
 
 On `motdang-server`: every five minutes a new commit on `main` is published, and once a day every address is asked if it answers. Two misses in a row and the invention leaves the index; it returns when its address answers. `https://motdang.net/labs/health.json` has the last check, `https://motdang.net/labs/registry.json` has the list.
+
+After a publish the server also runs `tools/pulse.py`: a new invention goes to #announcements once, an app that wants a tester goes to #app-and-site once for each version or state, yesterday's visits are counted, and up to three inventions a day get a copy at the Internet Archive. The week's report goes to #app-and-site on Monday.
+
+`test/look.mjs` photographs the built pages before publishing. `test/live.mjs` plays the published site; it names itself in its browser string and blocks the visit counter.
 
 Everything is a static file behind motdang.net's own bot gate. Shelves are buttons in the page, so there are no filter addresses to crawl.
 

@@ -16,5 +16,6 @@
   "stage": "play",
   "added": "2026-09-29",
   "toy": "rain",
-  "pin": 8
+  "pin": 8,
+  "licence": "CC BY 4.0"
 }

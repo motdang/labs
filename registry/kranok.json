@@ -18,5 +18,24 @@
   "shot": {
     "hide": true,
     "y": 375
+  },
+  "trade": {
+    "rank": 15,
+    "for": {
+      "en": "Lanna patterns as files, for cloth, signs and screens.",
+      "th": "ลายล้านนาเป็นไฟล์ สำหรับผ้า ป้าย และหน้าจอ",
+      "my": "လန်နာ ပုံစံဖိုင်များ၊ အထည်၊ ဆိုင်းဘုတ်၊ မျက်နှာပြင်အတွက်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Pattern files",
+          "th": "ไฟล์ลวดลาย",
+          "my": "ပုံစံဖိုင်များ"
+        },
+        "card": "patterns",
+        "opt": "patterns"
+      }
+    ]
   }
 }

@@ -18,5 +18,6 @@
   "toy": "qubit",
   "shot": {
     "y": 760
-  }
+  },
+  "licence": "MIT"
 }

@@ -15,5 +15,44 @@
   },
   "stage": "play",
   "url": "https://hongdam.net/software/",
-  "embed": false
+  "embed": false,
+  "trade": {
+    "rank": 3,
+    "for": {
+      "en": "Price lists, margins and quotes for a wholesaler, on your own computer.",
+      "th": "ใบราคา กำไร ใบเสนอราคา สำหรับร้านขายส่ง อยู่ในคอมของคุณ",
+      "my": "လက်ကားဆိုင်အတွက် ဈေးနှုန်းစာရင်း၊ အမြတ်၊ ဈေးကမ်းလွှာ၊ ကိုယ့်ကွန်ပျူတာထဲမှာ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "One business",
+          "th": "หนึ่งธุรกิจ",
+          "my": "လုပ်ငန်းတစ်ခု"
+        },
+        "card": "wholesale-studio",
+        "opt": "wholesale-studio"
+      },
+      {
+        "n": {
+          "en": "Set up for you",
+          "th": "ตั้งค่าให้",
+          "my": "တပ်ဆင်ပေး"
+        },
+        "card": "wholesale-studio",
+        "opt": "wholesale-studio-setup"
+      },
+      {
+        "n": {
+          "en": "Resell it, up to 10 clients",
+          "th": "เอาไปขายต่อ ได้ 10 ลูกค้า",
+          "my": "ပြန်ရောင်းခွင့်၊ ဖောက်သည် ၁၀ ဦးအထိ"
+        },
+        "card": "wholesale-studio",
+        "opt": "wholesale-studio-partner",
+        "per": "year"
+      }
+    ]
+  },
+  "licence": "Commercial"
 }

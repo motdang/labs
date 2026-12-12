@@ -14,5 +14,25 @@
   },
   "url": "https://nanobotco.github.io/scanner/",
   "stage": "play",
-  "added": "2026-09-19"
+  "added": "2026-09-19",
+  "trade": {
+    "rank": 13,
+    "for": {
+      "en": "A scanner inside your own app, reading on the phone.",
+      "th": "สแกนเนอร์ในแอปของคุณ อ่านในมือถือเลย",
+      "my": "သင့်အက်ပ်ထဲက စကင်နာ၊ ဖုန်းပေါ်မှာပဲ ဖတ်တယ်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "A web app that works offline",
+          "th": "เว็บแอปที่ใช้ได้ไม่ต้องมีเน็ต",
+          "my": "အင်တာနက်မလိုတဲ့ ဝဘ်အက်ပ်"
+        },
+        "card": "app",
+        "opt": "web-pwa"
+      }
+    ]
+  },
+  "licence": "MIT"
 }

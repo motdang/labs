@@ -1,0 +1,48 @@
+{
+  "id": "pop-capture",
+  "no": 91,
+  "group": "tool",
+  "name": {
+    "en": "POP Capture",
+    "th": "ป๊อปแคปเจอร์",
+    "my": "POP Capture"
+  },
+  "line": {
+    "en": "Paper forms walk in. Spreadsheets walk out.",
+    "th": "แบบฟอร์มกระดาษเดินเข้า ตารางเดินออก",
+    "my": "စာရွက်ပုံစံ ဝင်လာ၊ ဇယား ထွက်သွား။"
+  },
+  "url": "play/pop-capture/",
+  "stage": "play",
+  "added": "2026-12-12",
+  "licence": "Commercial",
+  "trade": {
+    "rank": 4,
+    "for": {
+      "en": "Stock counts, deliveries and samples, from paper into Excel, with every unsure cell marked.",
+      "th": "นับสต็อก รับของ เก็บตัวอย่าง จากกระดาษลง Excel ช่องไหนไม่ชัดมีเครื่องหมายบอก",
+      "my": "စတော့ခ်စာရင်း၊ ပစ္စည်းလက်ခံ၊ နမူနာစာရင်း စာရွက်ကနေ Excel ထဲ။ မသေချာတဲ့အကွက် အမှတ်အသားပြ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Set up for your own forms",
+          "th": "ตั้งค่าให้เข้ากับแบบฟอร์มของคุณ",
+          "my": "သင့်ပုံစံတွေနဲ့ တပ်ဆင်ပေး"
+        },
+        "price": "US$999",
+        "ask": "buy"
+      },
+      {
+        "n": {
+          "en": "We type your forms",
+          "th": "เราพิมพ์แบบฟอร์มให้",
+          "my": "ကျွန်တော်တို့ ရိုက်ပေးမယ်"
+        },
+        "card": "typing",
+        "opt": "typing",
+        "per": "100 forms"
+      }
+    ]
+  }
+}

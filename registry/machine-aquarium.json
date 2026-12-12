@@ -18,6 +18,34 @@
   "toy": "aquarium",
   "pin": 10,
   "shot": {
-    "y": 290
+    "y": 430,
+    "wait": 9000
+  },
+  "trade": {
+    "rank": 1,
+    "for": {
+      "en": "The bots on your own website, as a living tank for your lobby screen or homepage.",
+      "th": "บอทที่เข้าเว็บคุณ กลายเป็นตู้ปลามีชีวิต ไว้โชว์หน้าล็อบบี้หรือหน้าเว็บ",
+      "my": "သင့်ဝဘ်ကို လာတဲ့ဘော့တွေကို ဧည့်ခန်းမျက်နှာပြင်မှာ ငါးကန်အဖြစ် ပြပါ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Your site's own tank",
+          "th": "ตู้ปลาของเว็บคุณเอง",
+          "my": "သင့်ဝဘ်ရဲ့ ကိုယ်ပိုင်ငါးကန်"
+        },
+        "price": "US$2,500",
+        "ask": "commission"
+      },
+      {
+        "n": {
+          "en": "An exhibit for a museum or an event",
+          "th": "นิทรรศการสำหรับพิพิธภัณฑ์หรืองานอีเวนต์",
+          "my": "ပြတိုက် ဒါမှမဟုတ် ပွဲအတွက် ပြခန်း"
+        },
+        "ask": "commission"
+      }
+    ]
   }
 }

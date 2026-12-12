@@ -14,5 +14,24 @@
   },
   "url": "play/almanac/",
   "stage": "play",
-  "added": "2026-07-26"
+  "added": "2026-07-26",
+  "trade": {
+    "rank": 14,
+    "for": {
+      "en": "The northern Thai calendar, on your hotel or temple website.",
+      "th": "ปฏิทินล้านนา บนเว็บโรงแรมหรือเว็บวัดของคุณ",
+      "my": "မြောက်ပိုင်းထိုင်း ပြက္ခဒိန်၊ သင့်ဟိုတယ် ဝဘ်မှာ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "For your website",
+          "th": "สำหรับเว็บคุณ",
+          "my": "သင့်ဝဘ်အတွက်"
+        },
+        "card": "almanac-widget",
+        "opt": "almanac-widget"
+      }
+    ]
+  }
 }

@@ -18,5 +18,6 @@
   "toy": "loom",
   "shot": {
     "hide": true
-  }
+  },
+  "licence": "CC BY 4.0"
 }

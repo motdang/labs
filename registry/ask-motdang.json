@@ -15,5 +15,24 @@
   "url": "https://ask.motdang.net/",
   "stage": "play",
   "added": "2026-09-18",
-  "embed": false
+  "embed": false,
+  "trade": {
+    "rank": 11,
+    "for": {
+      "en": "A search box that answers in the visitor's own words.",
+      "th": "ช่องค้นหาที่เข้าใจคำพูดของคนเข้าเว็บ",
+      "my": "လာကြည့်သူရဲ့ စကားကို နားလည်တဲ့ ရှာဖွေကွက်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Search for your site",
+          "th": "ช่องค้นหาสำหรับเว็บคุณ",
+          "my": "သင့်ဝဘ်အတွက် ရှာဖွေကွက်"
+        },
+        "card": "web-search",
+        "opt": "web-search"
+      }
+    ]
+  }
 }
