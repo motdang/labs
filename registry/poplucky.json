@@ -1,0 +1,18 @@
+{
+  "id": "poplucky",
+  "no": 85,
+  "added": "2026-07-27",
+  "group": "tool",
+  "name": {
+    "en": "Poplucky",
+    "th": "ป๊อปลักกี้",
+    "my": "ပေါ့ပ်လပ်ကီး"
+  },
+  "line": {
+    "en": "Every blind box, with the box open.",
+    "th": "กล่องสุ่ม แบบเปิดกล่องแล้ว",
+    "my": "ကံစမ်းဘူးတွေ၊ ဘူးဖွင့်ပြီးသား။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/poplucky/"
+}

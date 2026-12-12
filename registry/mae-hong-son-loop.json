@@ -1,0 +1,18 @@
+{
+  "id": "mae-hong-son-loop",
+  "no": 82,
+  "added": "2026-09-19",
+  "group": "north",
+  "name": {
+    "en": "The Mae Hong Son Loop",
+    "th": "วงรอบแม่ฮ่องสอน",
+    "my": "မယ်ဟောင်ဆောင် ကွင်း"
+  },
+  "line": {
+    "en": "1,864 curves, counted.",
+    "th": "1,864 โค้ง นับมาแล้ว",
+    "my": "အကွေ့ ၁,၈၆၄ ခု၊ ရေတွက်ပြီးပြီ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/mae-hong-son-loop/"
+}

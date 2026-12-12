@@ -4,7 +4,7 @@
 
     labs.py add <url-or-apk> [--id x --name "..." --th "..." --my "..." --line "..." --line-th "..." --line-my "..."
                               --group toy|sci|north|tool --stage play|soon --android pkg --play none|closed|soon|public
-                              --apk path --version 1.0 --no-embed]
+                              --apk path --version 1.0 --added 2026-12-31 --no-embed]
                         write registry/<id>.json, make the picture, check it
     labs.py check       read every registry entry and report what is missing or wrong
     labs.py links       ask every address if it answers; writes state/health.json
@@ -485,6 +485,7 @@ def add(a):
     i = a.id or re.sub(r"[^a-z0-9]+", "-", (a.name or src.rstrip("/").split("/")[-1].removesuffix(".apk")).lower()).strip("-")
     f = REG / f"{i}.json"
     r = json.loads(f.read_text()) if f.exists() else {"id": i, "no": max([x["no"] for x in registry()] or [0]) + 1, "added": str(today())}
+    r["added"] = a.added or r["added"]
     r["group"] = a.group or r.get("group", "toy")
     nm, ln = r.setdefault("name", {}), r.setdefault("line", {})
     for k, v, d in (("en", a.name, page.get("title", i)), ("th", a.th, ""), ("my", a.my, "")):
@@ -535,7 +536,7 @@ def main():
     s.add_parser("feedback").add_argument("--days", type=int, default=90)
     a = s.add_parser("add")
     a.add_argument("src")
-    for o in ("id", "name", "th", "my", "line", "line-th", "line-my", "android", "apk", "version"):
+    for o in ("id", "name", "th", "my", "line", "line-th", "line-my", "android", "apk", "version", "added"):
         a.add_argument("--" + o)
     a.add_argument("--group", choices=["toy", "sci", "north", "tool"])
     a.add_argument("--stage", choices=["play", "soon"])

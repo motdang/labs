@@ -1,0 +1,18 @@
+{
+  "id": "pct",
+  "no": 81,
+  "added": "2026-09-28",
+  "group": "sci",
+  "name": {
+    "en": "Pacific Crest Trail",
+    "th": "แปซิฟิกเครสต์เทรล",
+    "my": "ပစိဖိတ် တောင်ကြောလမ်း"
+  },
+  "line": {
+    "en": "Mexico to Canada, drawn in stars.",
+    "th": "เม็กซิโกถึงแคนาดา วาดด้วยดวงดาว",
+    "my": "မက္ကဆီကိုကနေ ကနေဒါအထိ၊ ကြယ်တွေနဲ့ ဆွဲထားတယ်။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/pct/"
+}

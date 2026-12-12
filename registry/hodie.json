@@ -1,0 +1,18 @@
+{
+  "id": "hodie",
+  "no": 77,
+  "added": "2026-11-09",
+  "group": "toy",
+  "name": {
+    "en": "Hodie",
+    "th": "โฮดีเอ",
+    "my": "ဟိုဒီယေ"
+  },
+  "line": {
+    "en": "A saint got the visa stamped. This is the thank-you.",
+    "th": "นักบุญช่วยเรื่องวีซ่า นี่คือคำขอบคุณ",
+    "my": "သူတော်စင်က ဗီဇာတံဆိပ် ကူပေးတယ်။ ဒါက ကျေးဇူးတင်လွှာ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/hodie/"
+}

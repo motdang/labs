@@ -1,0 +1,18 @@
+{
+  "id": "amulet-atlas",
+  "no": 84,
+  "added": "2026-09-16",
+  "group": "sci",
+  "name": {
+    "en": "Amulet Atlas",
+    "th": "แผนที่เครื่องราง",
+    "my": "အဆောင် မြေပုံ"
+  },
+  "line": {
+    "en": "Luck, worldwide, worn or nailed above the door.",
+    "th": "โชคทั่วโลก ทั้งแบบห้อยคอและตอกเหนือประตู",
+    "my": "ကမ္ဘာတစ်ဝန်းက ကံကောင်းစေတဲ့ အဆောင်များ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/amulet-atlas/"
+}

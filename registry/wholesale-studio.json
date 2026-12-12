@@ -1,0 +1,19 @@
+{
+  "id": "wholesale-studio",
+  "no": 88,
+  "added": "2026-12-07",
+  "group": "tool",
+  "name": {
+    "en": "Wholesale Studio",
+    "th": "โฮลเซลสตูดิโอ",
+    "my": "လက်ကား စတူဒီယို"
+  },
+  "line": {
+    "en": "A PDF price list goes in, Excel comes out.",
+    "th": "ใส่ใบราคา PDF ได้ Excel ออกมา",
+    "my": "PDF ဈေးနှုန်းစာရင်း ထည့်၊ Excel ထွက်လာမယ်။"
+  },
+  "stage": "play",
+  "url": "https://hongdam.net/software/",
+  "embed": false
+}

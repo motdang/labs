@@ -1,0 +1,18 @@
+{
+  "id": "bots-crave",
+  "no": 78,
+  "added": "2026-09-28",
+  "group": "toy",
+  "name": {
+    "en": "What Bots Craaave",
+    "th": "บอตหิวอะไร",
+    "my": "ဘော့တွေ ဘာစားချင်လဲ"
+  },
+  "line": {
+    "en": "Linkdo. It has backlinks.",
+    "th": "ลิงก์โด้ มีแบ็กลิงก์ด้วยนะ",
+    "my": "လင့်ခ်ဒို။ ဘက်လင့်ခ်တွေ ပါတယ်။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/bots-crave/"
+}

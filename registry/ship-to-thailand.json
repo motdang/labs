@@ -1,0 +1,18 @@
+{
+  "id": "ship-to-thailand",
+  "no": 87,
+  "added": "2026-09-27",
+  "group": "tool",
+  "name": {
+    "en": "The Whole House, by Sea",
+    "th": "ขนทั้งบ้าน ทางทะเล",
+    "my": "တစ်အိမ်လုံး ပင်လယ်ကနေ"
+  },
+  "line": {
+    "en": "What the sofa pays to cross the Pacific.",
+    "th": "ค่าตั๋วข้ามแปซิฟิกของโซฟา",
+    "my": "ဆိုဖာ ပစိဖိတ်ဖြတ်ဖို့ ဘယ်လောက်ကျလဲ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/ship-to-thailand/"
+}

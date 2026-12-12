@@ -1,0 +1,18 @@
+{
+  "id": "chiang-mai-roads",
+  "no": 83,
+  "added": "2026-09-21",
+  "group": "north",
+  "name": {
+    "en": "Roads of Chiang Mai",
+    "th": "ถนนเชียงใหม่",
+    "my": "ချင်းမိုင် လမ်းများ"
+  },
+  "line": {
+    "en": "A square from 1296 and the four rings around it.",
+    "th": "สี่เหลี่ยมจากปี 1296 กับวงแหวนสี่ชั้น",
+    "my": "၁၂၉၆ ခုနှစ်က လေးထောင့်နဲ့ ကွင်းလေးကွင်း။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/chiang-mai-roads/"
+}
