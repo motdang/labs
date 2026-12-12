@@ -1,0 +1,18 @@
+{
+  "id": "the-circle-kings",
+  "no": 74,
+  "added": "2026-10-26",
+  "group": "north",
+  "name": {
+    "en": "The Circle Kings",
+    "th": "ราชาแห่งวงกลม",
+    "my": "စက်ဝိုင်းဘုရင်များ"
+  },
+  "line": {
+    "en": "Kingdoms with a middle and no edges.",
+    "th": "อาณาจักรที่มีใจกลาง แต่ไม่มีเส้นขอบ",
+    "my": "အလယ်ရှိပြီး အစွန်းမရှိတဲ့ ဘုရင့်နိုင်ငံများ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/mandala/"
+}

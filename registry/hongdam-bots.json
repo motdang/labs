@@ -1,0 +1,18 @@
+{
+  "id": "hongdam-bots",
+  "no": 89,
+  "added": "2026-10-18",
+  "group": "tool",
+  "name": {
+    "en": "A Bot Sold Us a Road",
+    "th": "บอทขายถนนให้เรา",
+    "my": "ဘော့တစ်ကောင်က လမ်းရောင်းတယ်"
+  },
+  "line": {
+    "en": "So we built three bots of our own.",
+    "th": "เราเลยสร้างบอทของเราสามตัว",
+    "my": "ဒါနဲ့ ကိုယ်ပိုင်ဘော့ သုံးကောင် ဆောက်လိုက်တယ်။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/bots/"
+}

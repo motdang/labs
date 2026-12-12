@@ -1,0 +1,18 @@
+{
+  "id": "phnom-penh",
+  "no": 75,
+  "added": "2026-09-29",
+  "group": "sci",
+  "name": {
+    "en": "Psar Phnom Penh",
+    "th": "ตลาดพนมเปญ",
+    "my": "ဖနောင်ပင် ဈေး"
+  },
+  "line": {
+    "en": "73,337 places, a river and a moon.",
+    "th": "73,337 สถานที่ แม่น้ำหนึ่งสาย พระจันทร์หนึ่งดวง",
+    "my": "နေရာ ၇၃,၃၃၇ ခု၊ မြစ်တစ်စင်း၊ လတစ်စင်း။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/phnom-penh/"
+}

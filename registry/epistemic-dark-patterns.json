@@ -1,0 +1,18 @@
+{
+  "id": "epistemic-dark-patterns",
+  "no": 80,
+  "added": "2026-12-07",
+  "group": "sci",
+  "name": {
+    "en": "Epistemic Dark Patterns",
+    "th": "กลลวงทางความรู้",
+    "my": "အသိပညာ လှည့်ကွက်များ"
+  },
+  "line": {
+    "en": "What happens when the lab assistant is an AI.",
+    "th": "เมื่อผู้ช่วยในแล็บเป็น AI",
+    "my": "ဓာတ်ခွဲခန်းလက်ထောက်က AI ဖြစ်တဲ့အခါ။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/epistemic-dark-patterns/"
+}

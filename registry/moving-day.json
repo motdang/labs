@@ -1,0 +1,18 @@
+{
+  "id": "moving-day",
+  "no": 79,
+  "added": "2026-09-29",
+  "group": "tool",
+  "name": {
+    "en": "Moving Day",
+    "th": "วันย้ายบ้าน",
+    "my": "အိမ်ပြောင်းတဲ့နေ့"
+  },
+  "line": {
+    "en": "Leaving one AI for another, with your boxes.",
+    "th": "ย้ายจาก AI ตัวหนึ่งไปอีกตัว พร้อมกล่องของคุณ",
+    "my": "AI တစ်ခုကနေ နောက်တစ်ခုကို ပစ္စည်းတွေနဲ့ ပြောင်းမယ်။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/moving-day/"
+}

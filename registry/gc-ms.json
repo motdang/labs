@@ -1,0 +1,18 @@
+{
+  "id": "gc-ms",
+  "no": 86,
+  "added": "2026-10-03",
+  "group": "sci",
+  "name": {
+    "en": "GC-MS: Who Tests It",
+    "th": "จีซี-เอ็มเอส ใครตรวจได้บ้าง",
+    "my": "GC-MS ဘယ်သူစစ်လဲ"
+  },
+  "line": {
+    "en": "The machine that knows what is in it.",
+    "th": "เครื่องที่รู้ว่าข้างในมีอะไร",
+    "my": "ဘာပါလဲ သိတဲ့ စက်။"
+  },
+  "stage": "play",
+  "url": "https://nanobotco.github.io/gc-ms/"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kin-jay",
+  "no": 76,
+  "added": "2026-10-07",
+  "group": "north",
+  "name": {
+    "en": "Kin Jay",
+    "th": "กินเจ",
+    "my": "သက်သတ်လွတ်ပွဲ"
+  },
+  "line": {
+    "en": "Nine days without garlic. Tap the street.",
+    "th": "เก้าวันไม่มีกระเทียม แตะที่ถนนดู",
+    "my": "ကြက်သွန်ဖြူမပါတဲ့ ကိုးရက်။ လမ်းကို နှိပ်ကြည့်။"
+  },
+  "stage": "play",
+  "url": "https://motdang.net/sites/kin-jay/"
+}
