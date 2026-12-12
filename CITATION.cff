@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite one invention by the citation on its own page, or the whole lab with this file."
+title: "Mot Dang Labs"
+type: software
+authors:
+  - family-names: Peacock
+    given-names: Nan
+    orcid: "https://orcid.org/0009-0005-2568-4431"
+url: "https://motdang.net/labs/"
+repository-code: "https://github.com/motdang/labs"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-12"

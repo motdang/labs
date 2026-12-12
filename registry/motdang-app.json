@@ -20,11 +20,12 @@
     "play": "soon",
     "apk": "apk/motdang.apk",
     "version": "0.5",
-    "minsdk": 26
-  },
-  "note": {
-    "en": "Shares its place on the phone with Nearest Toilet: one or the other.",
-    "th": "ใช้ที่เดียวกันกับแอปห้องน้ำใกล้ฉัน เลือกลงแอปใดแอปหนึ่ง",
-    "my": "အိမ်သာအက်ပ်နဲ့ တစ်ခုတည်းသာ တင်လို့ရတယ်။"
+    "minsdk": 26,
+    "since": "2026-10-28",
+    "try": {
+      "en": "Park, walk away, and let it bring you back.",
+      "th": "จอดรถ เดินไปไกล ๆ แล้วให้แอปพากลับมา",
+      "my": "ဆိုင်ကယ်ရပ်၊ ဝေးဝေးသွား၊ ပြီးရင် အက်ပ်နဲ့ ပြန်ရှာ။"
+    }
   }
 }

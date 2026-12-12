@@ -19,11 +19,18 @@
     "package": "com.nanobotco.thairoots",
     "play": "closed",
     "version": "1.1.0",
-    "open": false
+    "open": false,
+    "since": "2026-12-12",
+    "try": {
+      "en": "Pull up a word you use every day.",
+      "th": "ถอนคำที่ใช้ทุกวันขึ้นมาดูสักคำ",
+      "my": "နေ့တိုင်းသုံးတဲ့ စကားလုံးတစ်လုံး ဆွဲနုတ်ကြည့်ပါ။"
+    }
   },
   "pin": 3,
   "shot": {
     "y": 110,
     "click": ".sheet button, dialog button, [aria-label*=lose], .close"
-  }
+  },
+  "licence": "CC BY 4.0"
 }

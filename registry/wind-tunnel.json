@@ -1,0 +1,48 @@
+{
+  "id": "wind-tunnel",
+  "no": 90,
+  "group": "tool",
+  "name": {
+    "en": "The Wind Tunnel",
+    "th": "อุโมงค์ลม",
+    "my": "လေဥမင်"
+  },
+  "line": {
+    "en": "Hire an assistant. Then audit it.",
+    "th": "จ้างผู้ช่วยสักตัว แล้วตรวจงานมัน",
+    "my": "လက်ထောက်တစ်ယောက် ငှားပြီး စစ်ဆေးကြည့်ပါ။"
+  },
+  "url": "https://nanobotco.github.io/epistemic-dark-patterns/wind-tunnel/",
+  "stage": "play",
+  "added": "2026-12-09",
+  "repo": "epistemic-dark-patterns",
+  "licence": "PolyForm Noncommercial 1.0.0",
+  "trade": {
+    "rank": 6,
+    "for": {
+      "en": "Find out how your AI behaves when the evidence goes wrong.",
+      "th": "ดูว่า AI ของคุณทำยังไง เวลาหลักฐานผิด",
+      "my": "သက်သေ မှားတဲ့အခါ သင့် AI ဘယ်လိုလုပ်သလဲ ကြည့်ပါ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "One claim checked",
+          "th": "ตรวจหนึ่งข้ออ้าง",
+          "my": "အဆိုတစ်ခု စစ်ဆေး"
+        },
+        "card": "wind-tunnel",
+        "opt": "siwt-evidence-check"
+      },
+      {
+        "n": {
+          "en": "Your workflow, 24 cases",
+          "th": "ขั้นตอนงานของคุณ 24 เคส",
+          "my": "သင့်လုပ်ငန်းစဉ် ၂၄ မျိုး"
+        },
+        "card": "wind-tunnel",
+        "opt": "siwt-stress-test"
+      }
+    ]
+  }
+}

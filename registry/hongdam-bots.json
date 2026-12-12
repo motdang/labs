@@ -14,5 +14,24 @@
     "my": "ဒါနဲ့ ကိုယ်ပိုင်ဘော့ သုံးကောင် ဆောက်လိုက်တယ်။"
   },
   "stage": "play",
-  "url": "https://nanobotco.github.io/bots/"
+  "url": "https://nanobotco.github.io/bots/",
+  "trade": {
+    "rank": 10,
+    "for": {
+      "en": "A bot built for the job you keep doing by hand.",
+      "th": "บอทที่ทำงานที่คุณยังทำมืออยู่ทุกวัน",
+      "my": "လက်နဲ့ လုပ်နေရတဲ့ အလုပ်အတွက် ဘော့။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "One task, automated",
+          "th": "หนึ่งงาน ให้บอททำ",
+          "my": "အလုပ်တစ်ခု အလိုအလျောက်"
+        },
+        "card": "ai-automation",
+        "opt": "ai-automation"
+      }
+    ]
+  }
 }

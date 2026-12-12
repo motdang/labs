@@ -14,5 +14,35 @@
     "my": "ဓာတ်ခွဲခန်းလက်ထောက်က AI ဖြစ်တဲ့အခါ။"
   },
   "stage": "play",
-  "url": "https://nanobotco.github.io/epistemic-dark-patterns/"
+  "url": "https://nanobotco.github.io/epistemic-dark-patterns/",
+  "trade": {
+    "rank": 7,
+    "for": {
+      "en": "How AI misleads without lying, for teams that build or buy it.",
+      "th": "AI พาเราหลงโดยไม่ต้องโกหกยังไง สำหรับทีมที่สร้างหรือซื้อ AI",
+      "my": "AI က မလိမ်ဘဲ ဘယ်လို လမ်းလွှဲသလဲ၊ AI တည်ဆောက်သူ၊ ဝယ်သူတွေအတွက်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "A talk or workshop for your team",
+          "th": "บรรยายหรือเวิร์กช็อปให้ทีมคุณ",
+          "my": "သင့်အဖွဲ့အတွက် ဟောပြောပွဲ"
+        },
+        "price": "US$1,500",
+        "ask": "commission"
+      },
+      {
+        "n": {
+          "en": "One AI claim checked",
+          "th": "ตรวจคำพูด AI หนึ่งข้อ",
+          "my": "AI အဆိုတစ်ခု စစ်ဆေး"
+        },
+        "card": "wind-tunnel",
+        "opt": "siwt-evidence-check"
+      }
+    ]
+  },
+  "doi": "10.5281/zenodo.25034965",
+  "licence": "CC BY 4.0"
 }

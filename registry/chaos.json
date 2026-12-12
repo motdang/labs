@@ -16,5 +16,6 @@
   "stage": "play",
   "added": "2026-09-26",
   "toy": "chaos",
-  "pin": 7
+  "pin": 7,
+  "licence": "CC BY 4.0"
 }

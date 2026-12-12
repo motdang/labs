@@ -14,5 +14,38 @@
   },
   "url": "https://nanobotco.github.io/arun/",
   "stage": "play",
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "trade": {
+    "rank": 5,
+    "for": {
+      "en": "Your city's rivers, roads, rain and traffic as one working model.",
+      "th": "แม่น้ำ ถนน ฝน รถติด ของเมืองคุณ ในโมเดลเดียว",
+      "my": "သင့်မြို့ရဲ့ မြစ်၊ လမ်း၊ မိုး၊ ယာဉ်ကြော ပုံစံတစ်ခုထဲ။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "Your city",
+          "th": "เมืองของคุณ",
+          "my": "သင့်မြို့"
+        },
+        "price": "US$25,000",
+        "ask": "commission"
+      },
+      {
+        "n": {
+          "en": "One question about one place",
+          "th": "หนึ่งคำถาม เรื่องหนึ่งพื้นที่",
+          "my": "နေရာတစ်ခု၊ မေးခွန်းတစ်ခု"
+        },
+        "price": "US$2,500",
+        "ask": "commission"
+      }
+    ]
+  },
+  "licence": "CC BY 4.0",
+  "with": [
+    "Marcus",
+    "Wai Tun"
+  ]
 }

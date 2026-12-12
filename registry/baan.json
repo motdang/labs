@@ -19,6 +19,12 @@
     "play": "none",
     "apk": "apk/baan.apk",
     "version": "0.2",
-    "minsdk": 26
+    "minsdk": 26,
+    "since": "2026-09-29",
+    "try": {
+      "en": "Make it your home screen for a day.",
+      "th": "ตั้งเป็นหน้าจอหลักสักหนึ่งวัน",
+      "my": "တစ်ရက်လောက် ပင်မမျက်နှာပြင်အဖြစ် ထားကြည့်ပါ။"
+    }
   }
 }

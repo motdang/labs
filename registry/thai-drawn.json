@@ -20,6 +20,12 @@
     "play": "none",
     "apk": "https://motdang.net/sites/thai-drawn/thai-drawn.apk",
     "version": "1.0",
-    "minsdk": 24
+    "minsdk": 24,
+    "since": "2026-10-03",
+    "try": {
+      "en": "Type your own name and read it aloud.",
+      "th": "พิมพ์ชื่อตัวเอง แล้วอ่านออกเสียง",
+      "my": "ကိုယ့်နာမည်ကို ရိုက်ပြီး အသံထွက်ဖတ်ပါ။"
+    }
   }
 }

@@ -14,5 +14,24 @@
   },
   "url": "https://motdang.net/sites/doodle-map/",
   "stage": "play",
-  "added": "2026-10-05"
+  "added": "2026-10-05",
+  "trade": {
+    "rank": 16,
+    "for": {
+      "en": "Your town, hotel or market, drawn as a map people keep.",
+      "th": "เมือง โรงแรม หรือตลาดของคุณ วาดเป็นแผนที่ที่คนอยากเก็บ",
+      "my": "သင့်မြို့၊ ဟိုတယ်၊ ဈေးကို လူတွေ သိမ်းထားချင်တဲ့ မြေပုံအဖြစ်။"
+    },
+    "offers": [
+      {
+        "n": {
+          "en": "A map of your place",
+          "th": "แผนที่สถานที่ของคุณ",
+          "my": "သင့်နေရာရဲ့ မြေပုံ"
+        },
+        "card": "drawn",
+        "opt": "venue-map"
+      }
+    ]
+  }
 }

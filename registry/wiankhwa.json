@@ -19,6 +19,12 @@
     "play": "none",
     "apk": "apk/wiankhwa.apk",
     "version": "1.0",
-    "minsdk": 26
+    "minsdk": 26,
+    "since": "2026-08-19",
+    "try": {
+      "en": "Put it on the handlebars and ride round the moat.",
+      "th": "ติดที่แฮนด์รถ แล้ววนรอบคูเมือง",
+      "my": "လက်ကိုင်မှာတပ်ပြီး ကျုံးပတ်လည် စီးကြည့်ပါ။"
+    }
   }
 }
