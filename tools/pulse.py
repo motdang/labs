@@ -24,9 +24,9 @@ def token(n):
         return ""
 
 
-def call(u, body=None, head=None):
+def call(u, body=None, head=None, wait=60):
     q = urllib.request.Request(u, data=json.dumps(body).encode() if body is not None else None, headers={"content-type": "application/json", "User-Agent": "MotDangLabs/1 (+https://motdang.net/labs/)", **(head or {})})
-    with urllib.request.urlopen(q, timeout=60) as s:
+    with urllib.request.urlopen(q, timeout=wait) as s:
         t = s.read()
     return json.loads(t) if t.strip() else {}
 
@@ -161,24 +161,27 @@ def announce():
     f.write_text(json.dumps(seen, indent=1))
 
 
-def archive(most=3):
-    """A copy with somebody else's date on it."""
+def archive(most=3, seconds=75):
+    """A copy with somebody else's date on it. Other sites wait for this publish to end, so it has a clock."""
     f = labs.STATE / "archive.json"
-    have, asked = labs.jload(f, {}), 0
+    have, asked, end = labs.jload(f, {}), 0, time.time() + seconds
     for r in sorted(labs.registry(), key=lambda r: r["no"], reverse=True):
         u = r.get("url") or ""
         if r["id"] in have or not u.startswith("https://") or labs.early(r) or asked >= most:
             continue
+        if time.time() > end:
+            break
         try:
-            c = (call("https://archive.org/wayback/available?url=" + urllib.parse.quote(u, safe="")).get("archived_snapshots") or {}).get("closest")
+            c = (call("https://archive.org/wayback/available?url=" + urllib.parse.quote(u, safe=""), wait=12).get("archived_snapshots") or {}).get("closest")
             if c and c.get("available"):
                 have[r["id"]] = c["url"].replace("http://", "https://", 1)
             elif "motdang.net" not in u:   # our own gate keeps the archive's reader out
                 asked += 1
-                urllib.request.urlopen(urllib.request.Request("https://web.archive.org/save/" + u, headers={"User-Agent": labs.UA}), timeout=90).close()
+                urllib.request.urlopen(urllib.request.Request("https://web.archive.org/save/" + u, headers={"User-Agent": labs.UA}), timeout=25).close()
             time.sleep(1.5)
         except (OSError, ValueError):
             continue
+        f.write_text(json.dumps(have, indent=1))
     f.write_text(json.dumps(have, indent=1))
 
 
