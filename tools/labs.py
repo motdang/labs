@@ -198,8 +198,10 @@ def key_steps(r, live):
     """Closed test on Google Play: the key, the test, the app."""
     a = r["android"]
     pkg = a["package"]
-    return f'''<ol class="steps"><li data-key><b>{t3("Take the lab key", "รับกุญแจแล็บ", "ဓာတ်ခွဲခန်းသော့ ယူပါ")}</b><br><span class="s">{t3("Press Join group, with the Google account your phone uses for the Play Store.", "กด Join group ด้วยบัญชี Google ที่ใช้กับ Play Store ในเครื่อง", "ဖုန်းရဲ့ Play Store မှာသုံးတဲ့ Google အကောင့်နဲ့ Join group ကိုနှိပ်ပါ။")}</span><br><a class="btn" data-takekey href="{CFG["group"]["url"]}" target="_blank" rel="noopener">{t3("Open the key box", "เปิดกล่องกุญแจ", "သော့သေတ္တာ ဖွင့်မယ်")}</a></li>
-<li><b>{t3("Join the test", "เข้าร่วมทดสอบ", "စမ်းသပ်မှုမှာ ပါဝင်ပါ")}</b><br><span class="s">{t3("Press Become a tester.", "กด Become a tester (เป็นผู้ทดสอบ)", "Become a tester ကိုနှိပ်ပါ။")}</span><br><a class="btn" href="https://play.google.com/apps/testing/{pkg}" target="_blank" rel="noopener">{t3("Join", "เข้าร่วม", "ပါဝင်မယ်")}</a></li>
+    first = f'''<ol class="steps"><li data-key><b>{t3("Take the lab key", "รับกุญแจแล็บ", "ဓာတ်ခွဲခန်းသော့ ယူပါ")}</b><br><span class="s">{t3("Press Join group, with the Google account your phone uses for the Play Store.", "กด Join group ด้วยบัญชี Google ที่ใช้กับ Play Store ในเครื่อง", "ဖုန်းရဲ့ Play Store မှာသုံးတဲ့ Google အကောင့်နဲ့ Join group ကိုနှိပ်ပါ။")}</span><br><a class="btn" data-takekey href="{CFG["group"]["url"]}" target="_blank" rel="noopener">{t3("Open the key box", "เปิดกล่องกุญแจ", "သော့သေတ္တာ ဖွင့်မယ်")}</a></li>'''
+    if a.get("open") is False:
+        return first + f'''<li><b>{t3("The test opens next", "ขั้นต่อไป เปิดทดสอบ", "နောက်တစ်ဆင့် စမ်းသပ်မှု ဖွင့်မယ်")}</b><br><span class="s">{t3("Take the key now. Until then, this one plays in the browser.", "รับกุญแจไว้ก่อนได้ ระหว่างนี้เล่นในเบราว์เซอร์", "သော့ကို အခုယူထားပါ။ အဲဒီအထိ ဘရောက်ဇာမှာ သုံးလို့ရတယ်။")}</span></li></ol>'''
+    return first + f'''<li><b>{t3("Join the test", "เข้าร่วมทดสอบ", "စမ်းသပ်မှုမှာ ပါဝင်ပါ")}</b><br><span class="s">{t3("Press Become a tester.", "กด Become a tester (เป็นผู้ทดสอบ)", "Become a tester ကိုနှိပ်ပါ။")}</span><br><a class="btn" href="https://play.google.com/apps/testing/{pkg}" target="_blank" rel="noopener">{t3("Join", "เข้าร่วม", "ပါဝင်မယ်")}</a></li>
 <li><b>{t3("Install it", "ติดตั้ง", "ထည့်သွင်းပါ")}</b><br><a class="btn" href="https://play.google.com/store/apps/details?id={pkg}" target="_blank" rel="noopener">Google Play</a></li></ol>'''
 
 

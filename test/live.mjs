@@ -52,7 +52,7 @@ for (const id of ['hongnam', 'motdang-app', 'baan', 'wiankhwa', 'thai-drawn']) {
   const [dl] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), p.locator('a[download]').tap()]); const f = fs.readFileSync(await dl.path())
   ok('APK ' + id, f.subarray(0, 2).toString() === 'PK', Math.round(f.length / 1e3) + ' KB')
 }
-await p.goto(BASE + 'key/'); ok('lab key page', await p.locator('.apps a').count() === reg.inventions.filter(r => r.android && r.answers).length, reg.testers.live ? 'key is on' : 'key waits for the group')
+await p.goto(BASE + 'key/'); ok('key button goes to the group', !reg.testers.live || (await p.locator('[data-takekey]').getAttribute('href')) === reg.testers.url); ok('lab key page', await p.locator('.apps a').count() === reg.inventions.filter(r => r.android && r.answers).length, reg.testers.live ? 'key is on' : 'key waits for the group')
 await c.close()
 { // the feedback service itself, then take the vote back
   const u = 'https://mot-dang-claims.nanobotco.workers.dev/feedback', post = x => fetch(u, { method: 'POST', headers: { 'content-type': 'application/json', origin: 'https://motdang.net' }, body: JSON.stringify({ item: 'lab:selftest', x, page: '/labs/', lang: 'en', who: 'labs-selftest-0001' }) }).then(r => r.json())
