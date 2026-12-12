@@ -1,0 +1,18 @@
+{
+  "id": "earworm",
+  "no": 59,
+  "group": "tool",
+  "name": {
+    "en": "Earworm Log",
+    "th": "บันทึกเพลงติดหู",
+    "my": "နားထဲစွဲသီချင်း"
+  },
+  "line": {
+    "en": "Which song is stuck in your head right now?",
+    "th": "ตอนนี้เพลงอะไรติดหูอยู่",
+    "my": "အခု ဘယ်သီချင်း နားထဲစွဲနေလဲ။"
+  },
+  "url": "https://nanobotco.github.io/earworm/",
+  "stage": "play",
+  "added": "2026-10-13"
+}

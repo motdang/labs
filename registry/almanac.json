@@ -1,0 +1,18 @@
+{
+  "id": "almanac",
+  "no": 4,
+  "group": "north",
+  "name": {
+    "en": "Lanna Almanac",
+    "th": "วันเมือง",
+    "my": "လန်နာ ပြက္ခဒိန်"
+  },
+  "line": {
+    "en": "What day is it, according to the North?",
+    "th": "วันนี้วันอะไร ถามคนเมือง",
+    "my": "မြောက်ပိုင်းအလို ဒီနေ့ ဘာနေ့လဲ။"
+  },
+  "url": "play/almanac/",
+  "stage": "play",
+  "added": "2026-07-26"
+}

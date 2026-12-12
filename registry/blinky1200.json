@@ -1,0 +1,24 @@
+{
+  "id": "blinky1200",
+  "no": 6,
+  "group": "toy",
+  "name": {
+    "en": "blinky1200",
+    "th": "blinky1200 นาฬิกากะพริบ",
+    "my": "blinky1200 နာရီ"
+  },
+  "line": {
+    "en": "It has been flashing 12:00 since 1987. Fix it.",
+    "th": "กะพริบ 12:00 มาตั้งแต่ปี 1987 ไปตั้งให้ที",
+    "my": "၁၉၈၇ ကတည်းက 12:00 မှိတ်တုတ်မှိတ်တုတ်။ ပြင်ပေးပါ။"
+  },
+  "url": "play/blinky1200/",
+  "stage": "play",
+  "added": "2026-07-27",
+  "toy": "blinky1200",
+  "pin": 6,
+  "shot": {
+    "land": true,
+    "y": 50
+  }
+}

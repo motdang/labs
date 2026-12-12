@@ -1,0 +1,24 @@
+{
+  "id": "baan",
+  "no": 30,
+  "group": "tool",
+  "name": {
+    "en": "Baan",
+    "th": "บ้าน",
+    "my": "ဘန်း (အိမ်)"
+  },
+  "line": {
+    "en": "A home screen with eight big buttons and the moon.",
+    "th": "หน้าจอมือถือที่มีปุ่มใหญ่แปดปุ่มกับพระจันทร์",
+    "my": "ခလုတ်ကြီးရှစ်ခုနဲ့ လမင်းပါတဲ့ ဖုန်းမျက်နှာပြင်။"
+  },
+  "stage": "play",
+  "added": "2026-09-29",
+  "android": {
+    "package": "net.motdang.baan",
+    "play": "none",
+    "apk": "apk/baan.apk",
+    "version": "0.2",
+    "minsdk": 26
+  }
+}

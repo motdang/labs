@@ -1,0 +1,21 @@
+{
+  "id": "voynich",
+  "no": 49,
+  "group": "sci",
+  "name": {
+    "en": "The Voynich Manuscript",
+    "th": "ข้อเขียนวอยนิช",
+    "my": "ဗွိုင်းနစ် ကျမ်းစာ"
+  },
+  "line": {
+    "en": "600 years, nobody can read it. Your turn.",
+    "th": "600 ปีแล้วยังไม่มีใครอ่านออก ถึงตาคุณ",
+    "my": "နှစ် ၆၀၀ ဘယ်သူမှ မဖတ်နိုင်သေး။ သင့်အလှည့်။"
+  },
+  "url": "https://nanobotco.github.io/voynich/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true
+  }
+}

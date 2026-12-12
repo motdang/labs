@@ -1,0 +1,18 @@
+{
+  "id": "exceptional-magic",
+  "no": 19,
+  "group": "sci",
+  "name": {
+    "en": "Exceptional Magic",
+    "th": "เวทมนตร์แห่งเลขแปด",
+    "my": "ရှစ်လုံး မှော်ပညာ"
+  },
+  "line": {
+    "en": "Eight ways to multiply, and where they get you.",
+    "th": "คูณเลขได้แปดแบบ แล้วไปโผล่ที่ไหน",
+    "my": "မြှောက်နည်းရှစ်မျိုး၊ ဘယ်ရောက်သွားမလဲ။"
+  },
+  "url": "https://nanobotco.github.io/exceptional-magic/",
+  "stage": "play",
+  "added": "2026-09-23"
+}

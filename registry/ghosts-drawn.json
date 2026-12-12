@@ -1,0 +1,23 @@
+{
+  "id": "ghosts-drawn",
+  "no": 42,
+  "group": "north",
+  "name": {
+    "en": "Ghosts, Drawn",
+    "th": "ผีเหนือ ผีไทย",
+    "my": "သရဲများ ပုံဆွဲ"
+  },
+  "line": {
+    "en": "Krasue and friends, with sources.",
+    "th": "กระสือกับผองเพื่อน มีที่มาครบ",
+    "my": "ကရာဆူးနဲ့ သူငယ်ချင်းများ၊ ကိုးကားချက်နဲ့။"
+  },
+  "url": "https://nanobotco.github.io/ghosts-drawn/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true,
+    "y": 300,
+    "wait": 7000
+  }
+}

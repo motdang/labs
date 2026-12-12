@@ -1,0 +1,18 @@
+{
+  "id": "bayeux-tapestry",
+  "no": 39,
+  "group": "sci",
+  "name": {
+    "en": "The Bayeux Tapestry, Unrolled",
+    "th": "พรมผนังบาเยอ คลี่ทั้งผืน",
+    "my": "ဘေယူး ကော်ဇော"
+  },
+  "line": {
+    "en": "70 metres of embroidered gossip.",
+    "th": "เรื่องซุบซิบปักผ้า ยาว 70 เมตร",
+    "my": "ပန်းထိုးထားတဲ့ အတင်းစကား ၇၀ မီတာ။"
+  },
+  "url": "https://nanobotco.github.io/bayeux-tapestry/",
+  "stage": "play",
+  "added": "2026-10-03"
+}

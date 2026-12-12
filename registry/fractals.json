@@ -1,0 +1,23 @@
+{
+  "id": "fractals",
+  "no": 41,
+  "group": "toy",
+  "name": {
+    "en": "Play with Fractals",
+    "th": "เล่นกับแฟร็กทัล",
+    "my": "ဖရက်တယ် ကစားမယ်"
+  },
+  "line": {
+    "en": "A fern made of dice rolls.",
+    "th": "เฟิร์นที่งอกจากการทอยลูกเต๋า",
+    "my": "အန်စာတုံးခေါက်ပြီး ပေါက်လာတဲ့ ဖန်းပင်။"
+  },
+  "url": "https://nanobotco.github.io/fractals/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "toy": "fractals",
+  "pin": 4,
+  "shot": {
+    "hide": true
+  }
+}

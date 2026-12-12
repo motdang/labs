@@ -1,0 +1,18 @@
+{
+  "id": "jovilabe",
+  "no": 9,
+  "group": "sci",
+  "name": {
+    "en": "Jovilabe",
+    "th": "โจวิเลบ จันทร์ของดาวพฤหัส",
+    "my": "ဂျိုဗီလိတ်"
+  },
+  "line": {
+    "en": "Antique brass gears for Jupiter’s moons.",
+    "th": "เฟืองทองเหลืองโบราณหมุนดวงจันทร์ของดาวพฤหัส",
+    "my": "ဂျူပီတာလတွေအတွက် ရှေးဟောင်းကြေးဝါဂီယာ။"
+  },
+  "url": "https://wichaa.net/moon/",
+  "stage": "play",
+  "added": "2026-08-10"
+}

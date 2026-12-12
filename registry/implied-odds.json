@@ -1,0 +1,21 @@
+{
+  "id": "implied-odds",
+  "no": 22,
+  "group": "toy",
+  "name": {
+    "en": "Implied Odds",
+    "th": "อัตราต่อรองแฝง",
+    "my": "ဖဲဝိုင်း အလားအလာ"
+  },
+  "line": {
+    "en": "Poker sums for people who hate sums.",
+    "th": "เลขโป๊กเกอร์สำหรับคนเกลียดเลข",
+    "my": "ဂဏန်းမုန်းသူတွေအတွက် ပိုကာတွက်နည်း။"
+  },
+  "url": "https://nanobotco.github.io/implied-odds/",
+  "stage": "play",
+  "added": "2026-09-26",
+  "shot": {
+    "y": 390
+  }
+}

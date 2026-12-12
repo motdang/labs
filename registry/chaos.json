@@ -1,0 +1,20 @@
+{
+  "id": "chaos",
+  "no": 21,
+  "group": "sci",
+  "name": {
+    "en": "Chaos, Drawn",
+    "th": "ทฤษฎีความอลวน วาดให้ดู",
+    "my": "ကမောက်ကမ သီအိုရီ"
+  },
+  "line": {
+    "en": "Fling the pendulum. It has its own plans.",
+    "th": "เหวี่ยงลูกตุ้ม ไม่ซ้ำกันสักรอบ",
+    "my": "ချိန်သီးကို လွှဲပစ်လိုက်။ နှစ်ခါမတူဘူး။"
+  },
+  "url": "https://nanobotco.github.io/chaos/",
+  "stage": "play",
+  "added": "2026-09-26",
+  "toy": "chaos",
+  "pin": 7
+}

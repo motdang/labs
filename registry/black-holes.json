@@ -1,0 +1,21 @@
+{
+  "id": "black-holes",
+  "no": 15,
+  "group": "sci",
+  "name": {
+    "en": "Black Holes, Drawn",
+    "th": "หลุมดำ วาดจากสมการ",
+    "my": "တွင်းနက်များ"
+  },
+  "line": {
+    "en": "Drawn from the equations, at a polite distance.",
+    "th": "วาดจากสมการ ยืนดูห่าง ๆ",
+    "my": "ညီမျှခြင်းကနေ ဆွဲထားတယ်။ ဝေးဝေးကကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/black-holes/",
+  "stage": "play",
+  "added": "2026-09-22",
+  "shot": {
+    "y": 1760
+  }
+}

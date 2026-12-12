@@ -1,0 +1,18 @@
+{
+  "id": "suan-kham",
+  "no": 54,
+  "group": "north",
+  "name": {
+    "en": "The Word Garden",
+    "th": "สวนคำ",
+    "my": "စကားလုံး ဥယျာဉ်"
+  },
+  "line": {
+    "en": "180 Thai words, each grown into a tree.",
+    "th": "คำไทย 180 คำ ปลูกเป็นต้นไม้",
+    "my": "ထိုင်းစကားလုံး ၁၈၀၊ တစ်လုံးတစ်ပင်။"
+  },
+  "url": "https://nanobotco.github.io/suan-kham/",
+  "stage": "play",
+  "added": "2026-10-07"
+}

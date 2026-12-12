@@ -1,0 +1,17 @@
+{
+  "id": "mottie",
+  "no": 73,
+  "group": "tool",
+  "name": {
+    "en": "Mottie",
+    "th": "ม็อตตี้",
+    "my": "မော့တီ"
+  },
+  "line": {
+    "en": "An ant who reads your email so you can nap.",
+    "th": "มดที่อ่านอีเมลให้ คุณไปงีบได้",
+    "my": "သင် တစ်ရေးအိပ်နေချိန် အီးမေးလ်ဖတ်ပေးမယ့် ပုရွက်ဆိတ်။"
+  },
+  "stage": "soon",
+  "added": "2026-12-11"
+}

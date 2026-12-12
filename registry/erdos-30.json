@@ -1,0 +1,18 @@
+{
+  "id": "erdos-30",
+  "no": 70,
+  "group": "sci",
+  "name": {
+    "en": "Erdős Problem 30",
+    "th": "โจทย์แอร์ดิชข้อ 30",
+    "my": "အဲဒိုရှ် ပုစ္ဆာ ၃၀"
+  },
+  "line": {
+    "en": "Rulers with missing marks, and a prize.",
+    "th": "ไม้บรรทัดที่ขีดหายไป กับเงินรางวัล",
+    "my": "အမှတ်တွေပျောက်နေတဲ့ ပေတံ၊ ဆုငွေနဲ့။"
+  },
+  "url": "https://nanobotco.github.io/erdos-30/",
+  "stage": "play",
+  "added": "2026-12-05"
+}

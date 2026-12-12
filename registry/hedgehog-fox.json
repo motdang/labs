@@ -1,0 +1,18 @@
+{
+  "id": "hedgehog-fox",
+  "no": 62,
+  "group": "toy",
+  "name": {
+    "en": "The Hedgehog and the Fox",
+    "th": "เม่นกับหมาจิ้งจอก",
+    "my": "ဖြူကောင်နဲ့ မြေခွေး"
+  },
+  "line": {
+    "en": "A quiz. You are one of them.",
+    "th": "แบบทดสอบ คุณเป็นตัวใดตัวหนึ่ง",
+    "my": "ဉာဏ်စမ်း။ သင်က ဒီထဲက တစ်ကောင်။"
+  },
+  "url": "https://nanobotco.github.io/hedgehog-fox/",
+  "stage": "play",
+  "added": "2026-11-05"
+}

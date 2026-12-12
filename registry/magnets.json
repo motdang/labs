@@ -1,0 +1,20 @@
+{
+  "id": "magnets",
+  "no": 63,
+  "group": "toy",
+  "name": {
+    "en": "Fucking Magnets",
+    "th": "แม่เหล็กแม่งเจ๋ง",
+    "my": "သံလိုက် ဘယ်လိုအလုပ်လုပ်လဲ"
+  },
+  "line": {
+    "en": "How do they work? Grab two and find out.",
+    "th": "มันทำงานยังไงวะ จับสองก้อนมาลองเลย",
+    "my": "ဘယ်လိုအလုပ်လုပ်တာလဲ။ နှစ်ခုကိုင်ပြီး စမ်းကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/magnets/",
+  "stage": "play",
+  "added": "2026-11-24",
+  "toy": "magnets",
+  "pin": 1
+}

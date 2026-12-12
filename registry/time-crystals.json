@@ -1,0 +1,18 @@
+{
+  "id": "time-crystals",
+  "no": 64,
+  "group": "toy",
+  "name": {
+    "en": "Time Crystals, Drawn",
+    "th": "ผลึกเวลา วาดให้ดู",
+    "my": "အချိန်ပုံဆောင်ခဲ"
+  },
+  "line": {
+    "en": "Kick it twice, it answers once. Forever, if you like.",
+    "th": "เตะสองที มันตอบทีเดียว เตะไปได้เรื่อย ๆ",
+    "my": "နှစ်ခါကန်ရင် တစ်ခါပဲ ပြန်ဖြေတယ်။"
+  },
+  "url": "https://nanobotco.github.io/time-crystals/",
+  "stage": "play",
+  "added": "2026-11-24"
+}

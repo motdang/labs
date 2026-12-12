@@ -1,0 +1,28 @@
+{
+  "id": "thairoots",
+  "no": 7,
+  "group": "tool",
+  "name": {
+    "en": "Thai Roots",
+    "th": "รากศัพท์",
+    "my": "ထိုင်း စကားလုံးမြစ်"
+  },
+  "line": {
+    "en": "Pull a Thai word up by its roots.",
+    "th": "ถอนคำไทยขึ้นมาดูราก",
+    "my": "ထိုင်းစကားလုံးကို အမြစ်ကနေ ဆွဲနုတ်ကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/thairoots/",
+  "stage": "play",
+  "added": "2026-08-02",
+  "android": {
+    "package": "com.nanobotco.thairoots",
+    "play": "closed",
+    "version": "1.1.0"
+  },
+  "pin": 3,
+  "shot": {
+    "y": 110,
+    "click": ".sheet button, dialog button, [aria-label*=lose], .close"
+  }
+}

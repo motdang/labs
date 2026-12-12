@@ -1,0 +1,19 @@
+{
+  "id": "coucal-clock",
+  "no": 1,
+  "group": "tool",
+  "name": {
+    "en": "Coucal Clock",
+    "th": "นาฬิกานกกระปูด",
+    "my": "ဘုတ်ငှက် နာရီ"
+  },
+  "line": {
+    "en": "A teak cuckoo clock for a temple. The cuckoo is a coucal.",
+    "th": "นาฬิกาไม้สักถวายวัด นกที่ร้องคือนกกระปูด",
+    "my": "ဘုန်းကြီးကျောင်းအတွက် ကျွန်းသားနာရီ။ အော်တာက ဘုတ်ငှက်။"
+  },
+  "url": "https://github.com/NaNoBotCo/coucal-clock",
+  "stage": "soon",
+  "added": "2026-07-22",
+  "embed": false
+}

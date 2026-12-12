@@ -1,0 +1,22 @@
+{
+  "id": "tham-luang",
+  "no": 48,
+  "group": "north",
+  "name": {
+    "en": "Tham Luang, Drawn",
+    "th": "ถ้ำหลวง วาดด้วยคณิต",
+    "my": "ထမ်လွမ် လိုဏ်ဂူ"
+  },
+  "line": {
+    "en": "Eighteen days in 2018, followed through the cave.",
+    "th": "สิบแปดวันในปี 2561 ตามเข้าไปในถ้ำ",
+    "my": "၂၀၁၈ က ဆယ့်ရှစ်ရက်၊ လိုဏ်ဂူထဲ လိုက်ကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/tham-luang/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true,
+    "y": 405
+  }
+}

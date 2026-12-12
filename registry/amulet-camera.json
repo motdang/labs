@@ -1,0 +1,18 @@
+{
+  "id": "amulet-camera",
+  "no": 56,
+  "group": "tool",
+  "name": {
+    "en": "Amulet Camera",
+    "th": "กล้องพระ",
+    "my": "ဘုရားလွယ်ပုံ ကင်မရာ"
+  },
+  "line": {
+    "en": "Photograph an amulet, lose the tablecloth.",
+    "th": "ถ่ายพระเครื่อง ตัดผ้าปูโต๊ะทิ้งให้",
+    "my": "ဘုရားလွယ်ပုံရိုက်၊ စားပွဲခင်းကို ဖြတ်ထုတ်ပေးမယ်။"
+  },
+  "url": "https://nanobotco.github.io/amulet-camera/",
+  "stage": "play",
+  "added": "2026-10-12"
+}

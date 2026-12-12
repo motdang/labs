@@ -1,0 +1,18 @@
+{
+  "id": "chains-drawn",
+  "no": 31,
+  "group": "toy",
+  "name": {
+    "en": "Chains, Drawn",
+    "th": "โซ่ วาดให้ดู",
+    "my": "ဘလောက်ချိန်းများ"
+  },
+  "line": {
+    "en": "How blockchains gossip with each other.",
+    "th": "บล็อกเชนแต่ละสายซุบซิบกันยังไง",
+    "my": "ဘလောက်ချိန်းတွေ အချင်းချင်း ဘယ်လိုအတင်းပြောလဲ။"
+  },
+  "url": "https://nanobotco.github.io/chains-drawn/",
+  "stage": "play",
+  "added": "2026-09-29"
+}

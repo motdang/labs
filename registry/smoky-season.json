@@ -1,0 +1,21 @@
+{
+  "id": "smoky-season",
+  "no": 34,
+  "group": "north",
+  "name": {
+    "en": "The Smoky Season",
+    "th": "ฤดูหมอกควัน",
+    "my": "မီးခိုးရာသီ"
+  },
+  "line": {
+    "en": "1.8 million fires seen from space.",
+    "th": "ไฟ 1.8 ล้านจุด มองจากอวกาศ",
+    "my": "အာကာသကမြင်ရတဲ့ မီး ၁.၈ သန်း။"
+  },
+  "url": "https://motdang.net/sites/smoky-season/",
+  "stage": "play",
+  "added": "2026-09-29",
+  "shot": {
+    "hide": true
+  }
+}

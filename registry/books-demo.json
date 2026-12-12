@@ -1,0 +1,18 @@
+{
+  "id": "books-demo",
+  "no": 58,
+  "group": "tool",
+  "name": {
+    "en": "Books",
+    "th": "สมุดบัญชี",
+    "my": "စာရင်းစာအုပ်"
+  },
+  "line": {
+    "en": "Double-entry bookkeeping that fits in a browser.",
+    "th": "บัญชีคู่ในเบราว์เซอร์ บาทหรือเรียล",
+    "my": "ဘရောက်ဇာထဲက နှစ်ဘက်စာရင်း။ ဘတ် သို့ ရီးယဲ။"
+  },
+  "url": "https://nanobotco.github.io/books-demo/",
+  "stage": "play",
+  "added": "2026-10-13"
+}

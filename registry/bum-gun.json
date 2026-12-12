@@ -1,0 +1,18 @@
+{
+  "id": "bum-gun",
+  "no": 55,
+  "group": "north",
+  "name": {
+    "en": "How to Use a Bum Gun",
+    "th": "ใช้สายฉีดชำระ",
+    "my": "ရေပန်းသုံးနည်း"
+  },
+  "line": {
+    "en": "The greatest invention on this page is not ours.",
+    "th": "สิ่งประดิษฐ์ที่ดีที่สุดในหน้านี้ เราไม่ได้คิด",
+    "my": "ဒီစာမျက်နှာက အကောင်းဆုံးတီထွင်မှုက ကျွန်တော်တို့ဟာ မဟုတ်ဘူး။"
+  },
+  "url": "https://motdang.net/sites/bum-gun/",
+  "stage": "play",
+  "added": "2026-10-11"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "all-factored",
+  "no": 26,
+  "group": "sci",
+  "name": {
+    "en": "All Factored",
+    "th": "แยกหมดแล้ว",
+    "my": "အကုန်ခွဲပြီးပြီ"
+  },
+  "line": {
+    "en": "Why the locks on the internet are changing.",
+    "th": "ทำไมแม่กุญแจของอินเทอร์เน็ตกำลังเปลี่ยน",
+    "my": "အင်တာနက်သော့ခလောက်တွေ ဘာလို့ပြောင်းနေလဲ။"
+  },
+  "url": "https://nanobotco.github.io/all-factored/",
+  "stage": "play",
+  "added": "2026-09-28"
+}

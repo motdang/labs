@@ -1,0 +1,30 @@
+{
+  "id": "motdang-app",
+  "no": 36,
+  "group": "tool",
+  "name": {
+    "en": "Mot Dang, the App",
+    "th": "แอปมดแดง",
+    "my": "မိုးဒန် အက်ပ်"
+  },
+  "line": {
+    "en": "The map, your parked bike, and a live “I’m here”.",
+    "th": "แผนที่ รถที่จอดไว้ แล้วก็ปุ่ม “อยู่นี่”",
+    "my": "မြေပုံ၊ ရပ်ထားတဲ့ဆိုင်ကယ်၊ “ဒီမှာ” ခလုတ်။"
+  },
+  "url": "https://motdang.net/appmap/",
+  "stage": "play",
+  "added": "2026-10-01",
+  "android": {
+    "package": "net.motdang.app",
+    "play": "soon",
+    "apk": "apk/motdang.apk",
+    "version": "0.5",
+    "minsdk": 26
+  },
+  "note": {
+    "en": "Shares its place on the phone with Nearest Toilet: one or the other.",
+    "th": "ใช้ที่เดียวกันกับแอปห้องน้ำใกล้ฉัน เลือกลงแอปใดแอปหนึ่ง",
+    "my": "အိမ်သာအက်ပ်နဲ့ တစ်ခုတည်းသာ တင်လို့ရတယ်။"
+  }
+}

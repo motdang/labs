@@ -1,0 +1,18 @@
+{
+  "id": "engines-of-heaven",
+  "no": 10,
+  "group": "sci",
+  "name": {
+    "en": "The Engines of Heaven",
+    "th": "เครื่องจักรแห่งสวรรค์",
+    "my": "ကောင်းကင် အင်ဂျင်"
+  },
+  "line": {
+    "en": "The sums under your horoscope.",
+    "th": "เลขที่ซ่อนอยู่ใต้ดวงชะตา",
+    "my": "သင့်ဇာတာအောက်က တွက်ချက်မှုများ။"
+  },
+  "url": "https://engines-of-heaven.nanobotco.workers.dev/",
+  "stage": "play",
+  "added": "2026-08-15"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "talking-board",
+  "no": 24,
+  "group": "toy",
+  "name": {
+    "en": "Talking Board",
+    "th": "กระดานวิญญาณ",
+    "my": "ဝိညာဉ်ဘုတ်"
+  },
+  "line": {
+    "en": "A spirit board with bots in the empty seats.",
+    "th": "กระดานผีที่ให้บอทมานั่งเก้าอี้ว่าง",
+    "my": "ထိုင်ခုံလွတ်မှာ ဘော့တွေထိုင်တဲ့ ဝိညာဉ်ဘုတ်။"
+  },
+  "url": "https://nanobotco.github.io/talking-board/",
+  "stage": "play",
+  "added": "2026-09-26"
+}

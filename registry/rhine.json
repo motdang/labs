@@ -1,0 +1,22 @@
+{
+  "id": "rhine",
+  "no": 29,
+  "group": "toy",
+  "name": {
+    "en": "The Rhine Deck",
+    "th": "สำรับไรน์",
+    "my": "ရိုင်းဖဲထုပ်"
+  },
+  "line": {
+    "en": "Are you psychic? A server deals, a server counts.",
+    "th": "มีญาณทิพย์ไหม เซิร์ฟเวอร์แจกไพ่ เซิร์ฟเวอร์นับ",
+    "my": "ကြိုသိစွမ်းရှိလား။ ဆာဗာက ဖဲဝေ၊ ဆာဗာက ရေတွက်။"
+  },
+  "url": "https://nanobotco.github.io/rhine/",
+  "stage": "play",
+  "added": "2026-09-28",
+  "toy": "rhine",
+  "shot": {
+    "y": 1130
+  }
+}

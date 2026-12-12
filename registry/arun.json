@@ -1,0 +1,18 @@
+{
+  "id": "arun",
+  "no": 65,
+  "group": "sci",
+  "name": {
+    "en": "ARUN Laboratory",
+    "th": "แล็บอรุณ",
+    "my": "အာရုဏ် ဓာတ်ခွဲခန်း"
+  },
+  "line": {
+    "en": "Twenty-one exhibits of cities that might be.",
+    "th": "นิทรรศการ 21 ชิ้นของเมืองที่อาจเป็นได้",
+    "my": "ဖြစ်လာနိုင်တဲ့ မြို့များ၊ ပြခန်း ၂၁ ခု။"
+  },
+  "url": "https://nanobotco.github.io/arun/",
+  "stage": "play",
+  "added": "2026-11-26"
+}

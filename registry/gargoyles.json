@@ -1,0 +1,21 @@
+{
+  "id": "gargoyles",
+  "no": 57,
+  "group": "north",
+  "name": {
+    "en": "Gargoyles, Drawn",
+    "th": "การ์กอยล์ วาดด้วยคณิต",
+    "my": "ဂါဂွိုင်များ"
+  },
+  "line": {
+    "en": "Paris drainpipes with opinions.",
+    "th": "ท่อน้ำฝนปารีสที่มีความเห็นเยอะ",
+    "my": "သဘောထားကြီးတဲ့ ပါရီ ရေတံလျှောက်များ။"
+  },
+  "url": "https://nanobotco.github.io/gargoyles/",
+  "stage": "play",
+  "added": "2026-10-12",
+  "shot": {
+    "hide": true
+  }
+}

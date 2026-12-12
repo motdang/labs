@@ -1,0 +1,18 @@
+{
+  "id": "indras-net",
+  "no": 23,
+  "group": "sci",
+  "name": {
+    "en": "Indra’s Net, Drawn",
+    "th": "ตาข่ายพระอินทร์",
+    "my": "သိကြားမင်း၏ ကွန်ရက်"
+  },
+  "line": {
+    "en": "Every jewel shows every jewel. Tap one.",
+    "th": "แก้วทุกดวงสะท้อนแก้วทุกดวง แตะดูสักดวง",
+    "my": "ကျောက်တိုင်းမှာ ကျောက်အားလုံးပေါ်တယ်။ တစ်လုံးနှိပ်ကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/indras-net/",
+  "stage": "play",
+  "added": "2026-09-26"
+}

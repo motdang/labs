@@ -1,0 +1,26 @@
+{
+  "id": "effpots",
+  "no": 69,
+  "group": "tool",
+  "name": {
+    "en": "effpots",
+    "th": "effpots หัวใจบนมือถือ",
+    "my": "effpots နှလုံးဂရပ်"
+  },
+  "line": {
+    "en": "Your heart on your phone, on flare-up days.",
+    "th": "ดูหัวใจบนมือถือ ในวันที่อาการกำเริบ",
+    "my": "ရောဂါထတဲ့နေ့မှာ နှလုံးကို ဖုန်းပေါ်ကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/effpots/",
+  "stage": "play",
+  "added": "2026-12-05",
+  "shot": {
+    "y": 500
+  },
+  "note": {
+    "en": "The app is US$5.55, paid once.",
+    "th": "แอปราคา 5.55 ดอลลาร์สหรัฐ จ่ายครั้งเดียว",
+    "my": "အက်ပ်က US$5.55၊ တစ်ခါပဲ ပေးရတယ်။"
+  }
+}

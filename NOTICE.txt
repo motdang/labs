@@ -1,0 +1,6 @@
+Mot Dang Labs
+
+CODE: MIT, in LICENSE.
+WORDS AND PICTURES: CC BY 4.0, in LICENSE-CC-BY-4.0.txt. Attribute to NaN / Mot Dang, with a link to https://motdang.net/labs/.
+FONTS: Prompt, Chonburi and Sriracha, SIL Open Font License, in src/fonts/.
+THE INVENTIONS in play/ and apk/, and the ones linked from registry/, each have their own licence.

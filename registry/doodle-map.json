@@ -1,0 +1,18 @@
+{
+  "id": "doodle-map",
+  "no": 51,
+  "group": "north",
+  "name": {
+    "en": "Chiang Mai, Doodled",
+    "th": "เชียงใหม่ วาดเล่น",
+    "my": "ချင်းမိုင် ခြစ်ပုံ"
+  },
+  "line": {
+    "en": "The whole city as a doodle you can walk.",
+    "th": "ทั้งเมืองเป็นภาพวาดเล่น เดินได้",
+    "my": "မြို့တစ်မြို့လုံးကို ခြစ်ပုံအဖြစ် လမ်းလျှောက်ကြည့်။"
+  },
+  "url": "https://motdang.net/sites/doodle-map/",
+  "stage": "play",
+  "added": "2026-10-05"
+}

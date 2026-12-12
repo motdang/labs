@@ -1,0 +1,22 @@
+{
+  "id": "kranok",
+  "no": 43,
+  "group": "north",
+  "name": {
+    "en": "Kranok, Drawn",
+    "th": "กนก วาดด้วยคณิต",
+    "my": "ကနုတ်"
+  },
+  "line": {
+    "en": "The flame of Thai ornament, one curl at a time.",
+    "th": "เปลวกนก ทีละขด",
+    "my": "ထိုင်းကနုတ် မီးလျှံ၊ တစ်ခွေချင်း။"
+  },
+  "url": "https://motdang.net/sites/kranok/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true,
+    "y": 375
+  }
+}

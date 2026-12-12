@@ -1,0 +1,18 @@
+{
+  "id": "chemtrails",
+  "no": 27,
+  "group": "sci",
+  "name": {
+    "en": "Chemtrails? It’s ice.",
+    "th": "เคมเทรล? มันคือน้ำแข็ง",
+    "my": "လေယာဉ်တန်း? ရေခဲပါ။"
+  },
+  "line": {
+    "en": "What the plane above you is leaving behind.",
+    "th": "เช็กเครื่องบินเหนือหัวตอนนี้เลย",
+    "my": "ခေါင်းပေါ်က လေယာဉ်ကို အခုစစ်ကြည့်။"
+  },
+  "url": "https://nanobotco.github.io/chemtrails/",
+  "stage": "play",
+  "added": "2026-09-28"
+}

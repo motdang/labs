@@ -1,0 +1,21 @@
+{
+  "id": "blinky",
+  "no": 3,
+  "group": "toy",
+  "name": {
+    "en": "blinky",
+    "th": "blinky เครื่องวิดีโอ",
+    "my": "blinky ဗီဒီယိုစက်"
+  },
+  "line": {
+    "en": "A VCR with nothing to watch and everything to press.",
+    "th": "เครื่องวิดีโอที่ไม่มีอะไรให้ดู แต่มีปุ่มให้กดทั้งเครื่อง",
+    "my": "ကြည့်စရာမရှိ၊ နှိပ်စရာတွေပဲရှိတဲ့ ဗီဒီယိုစက်။"
+  },
+  "url": "play/blinky/",
+  "stage": "play",
+  "added": "2026-07-24",
+  "shot": {
+    "y": 200
+  }
+}

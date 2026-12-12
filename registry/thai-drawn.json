@@ -1,0 +1,25 @@
+{
+  "id": "thai-drawn",
+  "no": 46,
+  "group": "tool",
+  "name": {
+    "en": "Thai, Drawn",
+    "th": "ภาษาไทย วาดให้ดู",
+    "my": "ထိုင်းစာ ပုံဆွဲသင်"
+  },
+  "line": {
+    "en": "44 consonants that move. One is a chicken.",
+    "th": "พยัญชนะ 44 ตัวขยับได้ ตัวแรกเป็นไก่",
+    "my": "လှုပ်ရှားတဲ့ ဗျည်း ၄၄ လုံး။ ပထမက ကြက်။"
+  },
+  "url": "https://motdang.net/sites/thai-drawn/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "android": {
+    "package": "net.motdang.thaidrawn",
+    "play": "none",
+    "apk": "https://motdang.net/sites/thai-drawn/thai-drawn.apk",
+    "version": "1.0",
+    "minsdk": 24
+  }
+}

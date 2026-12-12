@@ -1,0 +1,22 @@
+{
+  "id": "warp-and-weft",
+  "no": 35,
+  "group": "north",
+  "name": {
+    "en": "Warp and Weft",
+    "th": "เส้นยืน เส้นพุ่ง",
+    "my": "တိုင်ချည်နဲ့ ဖောက်ချည်"
+  },
+  "line": {
+    "en": "A silk loom that runs on multiplication.",
+    "th": "กี่ทอไหมที่เดินด้วยการคูณ",
+    "my": "အမြှောက်နဲ့လည်တဲ့ ပိုးယက်ကန်း။"
+  },
+  "url": "https://nanobotco.github.io/warp-and-weft/",
+  "stage": "play",
+  "added": "2026-09-30",
+  "toy": "loom",
+  "shot": {
+    "hide": true
+  }
+}

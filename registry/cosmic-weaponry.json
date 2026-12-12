@@ -1,0 +1,22 @@
+{
+  "id": "cosmic-weaponry",
+  "no": 40,
+  "group": "north",
+  "name": {
+    "en": "Cosmic Weaponry, Drawn",
+    "th": "อาวุธเทพ วาดด้วยคณิต",
+    "my": "နတ်လက်နက်များ"
+  },
+  "line": {
+    "en": "Thunderbolts and thrown axes, live.",
+    "th": "สายฟ้าเมขลา ขวานรามสูร ขยับได้",
+    "my": "မိုးကြိုးနဲ့ ပစ်တဲ့ပုဆိန်၊ လှုပ်ရှားနေတယ်။"
+  },
+  "url": "https://nanobotco.github.io/cosmic-weaponry/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true,
+    "y": 320
+  }
+}

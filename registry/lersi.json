@@ -1,0 +1,18 @@
+{
+  "id": "lersi",
+  "no": 38,
+  "group": "north",
+  "name": {
+    "en": "Lersi",
+    "th": "ฤๅษีดัดตน",
+    "my": "ရသေ့ အကြောလျှော့"
+  },
+  "line": {
+    "en": "41 hermit stretches. Your back will write to us.",
+    "th": "ฤๅษีดัดตน 41 ท่า เดี๋ยวหลังเขียนมาขอบคุณ",
+    "my": "ရသေ့အကြောလျှော့ ၄၁ မျိုး။ ခါးက ကျေးဇူးတင်စာရေးလိမ့်မယ်။"
+  },
+  "url": "https://nanobotco.github.io/lersi/",
+  "stage": "play",
+  "added": "2026-10-02"
+}

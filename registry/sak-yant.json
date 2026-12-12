@@ -1,0 +1,21 @@
+{
+  "id": "sak-yant",
+  "no": 12,
+  "group": "north",
+  "name": {
+    "en": "What Does Your Sak Yant Mean?",
+    "th": "ยันต์ของคุณแปลว่าอะไร",
+    "my": "သင့်ယန္တရား ဘာအဓိပ္ပာယ်လဲ"
+  },
+  "line": {
+    "en": "You have had it for years. Find out.",
+    "th": "สักมาหลายปีแล้ว มาดูว่าแปลว่าอะไร",
+    "my": "ထိုးထားတာ ကြာပြီ။ အခုသိလိုက်ပါ။"
+  },
+  "url": "https://sak-yant.nanobotco.workers.dev/",
+  "stage": "play",
+  "added": "2026-08-20",
+  "shot": {
+    "y": 60
+  }
+}

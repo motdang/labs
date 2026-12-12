@@ -1,0 +1,18 @@
+{
+  "id": "skipdjt",
+  "no": 2,
+  "group": "tool",
+  "name": {
+    "en": "Skip DJT",
+    "th": "ข้ามสนามบิน DJT",
+    "my": "DJT လေဆိပ် ရှောင်မယ်"
+  },
+  "line": {
+    "en": "Fares from the airports next door.",
+    "th": "ราคาตั๋วจากสนามบินข้าง ๆ",
+    "my": "ဘေးက လေဆိပ်များ၏ လက်မှတ်ဈေး။"
+  },
+  "url": "https://nanobotco.github.io/skipdjt/",
+  "stage": "play",
+  "added": "2026-07-22"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "hongnam",
+  "no": 8,
+  "group": "tool",
+  "name": {
+    "en": "Nearest Toilet",
+    "th": "ห้องน้ำใกล้ฉัน",
+    "my": "အနီးဆုံး အိမ်သာ"
+  },
+  "line": {
+    "en": "The most urgent map in Chiang Mai. Works with no signal.",
+    "th": "แผนที่ที่ด่วนที่สุดในเชียงใหม่ ไม่มีเน็ตก็เปิดได้",
+    "my": "ချင်းမိုင်မှာ အရေးကြီးဆုံးမြေပုံ။ လိုင်းမရှိလည်း ရတယ်။"
+  },
+  "url": "https://motdang.net/toilets.html",
+  "stage": "play",
+  "added": "2026-08-03",
+  "android": {
+    "package": "net.motdang.app",
+    "play": "none",
+    "apk": "https://motdang.net/app/motdang-hongnam.apk",
+    "version": "1.1",
+    "minsdk": 26
+  },
+  "note": {
+    "en": "Shares its place on the phone with the Mot Dang app: one or the other.",
+    "th": "ใช้ที่เดียวกันกับแอปมดแดงในเครื่อง เลือกลงแอปใดแอปหนึ่ง",
+    "my": "မိုးဒန်အက်ပ်နဲ့ တစ်ခုတည်းသာ တင်လို့ရတယ်။"
+  },
+  "pin": 11
+}

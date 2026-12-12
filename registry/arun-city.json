@@ -1,0 +1,18 @@
+{
+  "id": "arun-city",
+  "no": 67,
+  "group": "sci",
+  "name": {
+    "en": "ARUN · Phnom Penh",
+    "th": "อรุณ · พนมเปญ",
+    "my": "အာရုဏ် · ဖနောင်ပင်"
+  },
+  "line": {
+    "en": "A whole city on your phone: river, rain, traffic.",
+    "th": "ทั้งเมืองอยู่ในมือถือ แม่น้ำ ฝน รถติด",
+    "my": "ဖုန်းထဲမှာ မြို့တစ်မြို့လုံး၊ မြစ်၊ မိုး၊ ယာဉ်ကြော။"
+  },
+  "url": "https://nanobotco.github.io/arun/city/",
+  "stage": "play",
+  "added": "2026-11-28"
+}

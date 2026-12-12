@@ -1,0 +1,23 @@
+{
+  "id": "machine-aquarium",
+  "no": 72,
+  "group": "toy",
+  "name": {
+    "en": "Machine Aquarium",
+    "th": "ตู้ปลาบอท",
+    "my": "ဘော့ ငါးကန်"
+  },
+  "line": {
+    "en": "The robots that read our website, as fish.",
+    "th": "บอทที่มาอ่านเว็บเรา กลายเป็นปลาในตู้",
+    "my": "ကျွန်တော်တို့ဝဘ်ကို လာဖတ်တဲ့ ဘော့တွေ ငါးဖြစ်သွားပြီ။"
+  },
+  "url": "https://nanobotco.github.io/machine-aquarium/",
+  "stage": "play",
+  "added": "2026-12-10",
+  "toy": "aquarium",
+  "pin": 10,
+  "shot": {
+    "y": 290
+  }
+}

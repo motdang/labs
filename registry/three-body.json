@@ -1,0 +1,23 @@
+{
+  "id": "three-body",
+  "no": 18,
+  "group": "sci",
+  "name": {
+    "en": "The Three-Body Problem",
+    "th": "ปัญหาวัตถุสามชิ้น",
+    "my": "ဝတ္ထုသုံးခု ပုစ္ဆာ"
+  },
+  "line": {
+    "en": "Two planets dance. Add a third, regret it.",
+    "th": "ดาวสองดวงเต้นรำกันดี ใส่ดวงที่สามแล้วเละ",
+    "my": "ဂြိုဟ်နှစ်လုံး ကကြတယ်။ တတိယတစ်လုံးထည့်ရင် ရှုပ်ပြီ။"
+  },
+  "url": "https://nanobotco.github.io/three-body/",
+  "stage": "play",
+  "added": "2026-09-22",
+  "toy": "threebody",
+  "pin": 12,
+  "shot": {
+    "y": 1060
+  }
+}

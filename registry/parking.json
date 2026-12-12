@@ -1,0 +1,18 @@
+{
+  "id": "parking",
+  "no": 60,
+  "group": "tool",
+  "name": {
+    "en": "Parking",
+    "th": "ที่จอดรถ",
+    "my": "ကားပါကင်"
+  },
+  "line": {
+    "en": "Where to park, and where you parked.",
+    "th": "จอดตรงไหนดี แล้วเมื่อกี้จอดไว้ไหน",
+    "my": "ဘယ်မှာရပ်မလဲ၊ ဘယ်မှာရပ်ခဲ့လဲ။"
+  },
+  "url": "https://motdang.net/parking/",
+  "stage": "play",
+  "added": "2026-10-13"
+}

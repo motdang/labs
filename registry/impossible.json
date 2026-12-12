@@ -1,0 +1,21 @@
+{
+  "id": "impossible",
+  "no": 53,
+  "group": "sci",
+  "name": {
+    "en": "Ten Impossible Problems",
+    "th": "สิบโจทย์ที่ว่าทำไม่ได้",
+    "my": "မဖြစ်နိုင်တဲ့ ပုစ္ဆာ ဆယ်ခု"
+  },
+  "line": {
+    "en": "Ten problems that looked impossible on Monday.",
+    "th": "สิบโจทย์ที่วันจันทร์ยังดูเป็นไปไม่ได้",
+    "my": "တနင်္လာနေ့က မဖြစ်နိုင်ဘူးထင်ခဲ့တဲ့ ပုစ္ဆာဆယ်ခု။"
+  },
+  "url": "https://nanobotco.github.io/impossible/",
+  "stage": "play",
+  "added": "2026-10-07",
+  "shot": {
+    "y": 390
+  }
+}

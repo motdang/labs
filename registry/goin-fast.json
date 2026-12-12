@@ -1,0 +1,18 @@
+{
+  "id": "goin-fast",
+  "no": 16,
+  "group": "sci",
+  "name": {
+    "en": "Goin’ Fast",
+    "th": "ซิ่ง",
+    "my": "မြန်မြန်သွားမယ်"
+  },
+  "line": {
+    "en": "Twenty speeds, from continents to light.",
+    "th": "ยี่สิบความเร็ว จากทวีปเลื่อนถึงแสง",
+    "my": "အမြန်နှုန်းနှစ်ဆယ်၊ တိုက်ကြီးရွေ့တာကနေ အလင်းအထိ။"
+  },
+  "url": "https://nanobotco.github.io/goin-fast/",
+  "stage": "play",
+  "added": "2026-09-22"
+}

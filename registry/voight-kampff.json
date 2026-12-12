@@ -1,0 +1,18 @@
+{
+  "id": "voight-kampff",
+  "no": 25,
+  "group": "tool",
+  "name": {
+    "en": "Voight-Kampff",
+    "th": "บททดสอบวอยต์-แคมพ์",
+    "my": "ဗွိုက်-ကမ့်ဖ် စမ်းသပ်ချက်"
+  },
+  "line": {
+    "en": "Nightly gossip about the robots reading our site.",
+    "th": "เรื่องซุบซิบรายคืนของบอทที่มาอ่านเว็บเรา",
+    "my": "ဝဘ်ကိုလာဖတ်တဲ့ ဘော့တွေအကြောင်း ညစဉ်အတင်း။"
+  },
+  "url": "https://motdang.net/voight-kampff/",
+  "stage": "play",
+  "added": "2026-09-26"
+}

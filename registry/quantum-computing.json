@@ -1,0 +1,22 @@
+{
+  "id": "quantum-computing",
+  "no": 17,
+  "group": "sci",
+  "name": {
+    "en": "Quantum Computing, plainly",
+    "th": "ควอนตัมคอมพิวติง ภาษาคน",
+    "my": "ကွမ်တမ် ကွန်ပျူတာ ရိုးရိုးလေး"
+  },
+  "line": {
+    "en": "Look at the coin and ruin it.",
+    "th": "มองเหรียญปุ๊บ มันพังปั๊บ",
+    "my": "အကြွေစေ့ကို ကြည့်လိုက်တာနဲ့ ပျက်သွားတယ်။"
+  },
+  "url": "https://nanobotco.github.io/quantum-computing/",
+  "stage": "play",
+  "added": "2026-09-22",
+  "toy": "qubit",
+  "shot": {
+    "y": 760
+  }
+}

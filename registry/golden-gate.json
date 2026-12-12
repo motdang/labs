@@ -1,0 +1,22 @@
+{
+  "id": "golden-gate",
+  "no": 28,
+  "group": "toy",
+  "name": {
+    "en": "The Golden Gate Bridge",
+    "th": "สะพานโกลเดนเกต",
+    "my": "ရွှေတံခါးတံတား"
+  },
+  "line": {
+    "en": "A bridge made of arithmetic, with today’s fog.",
+    "th": "สะพานที่สร้างจากเลข พร้อมหมอกของวันนี้",
+    "my": "ဂဏန်းနဲ့ဆောက်တဲ့ တံတား။ ဒီနေ့ မြူနဲ့။"
+  },
+  "url": "https://nanobotco.github.io/golden-gate/",
+  "stage": "play",
+  "added": "2026-09-28",
+  "shot": {
+    "hide": true,
+    "y": 480
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "scanner",
+  "no": 14,
+  "group": "tool",
+  "name": {
+    "en": "Scanner",
+    "th": "สแกนเนอร์",
+    "my": "စကင်နာ"
+  },
+  "line": {
+    "en": "Your phone becomes the copy shop.",
+    "th": "มือถือกลายเป็นร้านถ่ายเอกสาร",
+    "my": "ဖုန်းက မိတ္တူဆိုင် ဖြစ်သွားပြီ။"
+  },
+  "url": "https://nanobotco.github.io/scanner/",
+  "stage": "play",
+  "added": "2026-09-19"
+}

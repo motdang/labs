@@ -1,0 +1,18 @@
+{
+  "id": "expedite",
+  "no": 32,
+  "group": "toy",
+  "name": {
+    "en": "Saint Expedite",
+    "th": "นักบุญเอ็กซ์เปดิต",
+    "my": "စိန့်အက်စ်ပဒိုက်"
+  },
+  "line": {
+    "en": "Catch the crow that says “tomorrow”.",
+    "th": "จับอีกาที่ร้องว่า “พรุ่งนี้”",
+    "my": "“မနက်ဖြန်” လို့အော်တဲ့ ကျီးကို ဖမ်း။"
+  },
+  "url": "https://nanobotco.github.io/expedite/",
+  "stage": "play",
+  "added": "2026-09-29"
+}

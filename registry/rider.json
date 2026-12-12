@@ -1,0 +1,18 @@
+{
+  "id": "rider",
+  "no": 45,
+  "group": "toy",
+  "name": {
+    "en": "Rider",
+    "th": "ไรเดอร์",
+    "my": "ဒယ်လီဘာရီ ဆိုင်ကယ်သမား"
+  },
+  "line": {
+    "en": "Deliver the noodles. A new Chiang Mai route daily.",
+    "th": "ไปส่งก๋วยเตี๋ยว เส้นทางใหม่ในเชียงใหม่ทุกวัน",
+    "my": "ခေါက်ဆွဲသွားပို့။ ချင်းမိုင်လမ်းအသစ် နေ့တိုင်း။"
+  },
+  "url": "https://motdang.net/sites/rider/",
+  "stage": "play",
+  "added": "2026-10-03"
+}

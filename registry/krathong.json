@@ -1,0 +1,21 @@
+{
+  "id": "krathong",
+  "no": 44,
+  "group": "north",
+  "name": {
+    "en": "Krathong, Drawn",
+    "th": "กระทง วาดด้วยคณิต",
+    "my": "ကြာထုံ"
+  },
+  "line": {
+    "en": "Fold one, float one, lose it to the Ping.",
+    "th": "พับเอง ลอยเอง แล้วปล่อยแม่ปิงพาไป",
+    "my": "ခေါက်၊ မျှော၊ ပင်းမြစ်က သယ်သွားလိမ့်မယ်။"
+  },
+  "url": "https://motdang.net/sites/krathong/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "shot": {
+    "hide": true
+  }
+}

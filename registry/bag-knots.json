@@ -1,0 +1,18 @@
+{
+  "id": "bag-knots",
+  "no": 50,
+  "group": "north",
+  "name": {
+    "en": "Bag Knots",
+    "th": "มัดถุง",
+    "my": "အိတ်ချည်နည်း"
+  },
+  "line": {
+    "en": "How the soup lady ties it. How you open it.",
+    "th": "แม่ค้ามัดยังไง แล้วเราแกะยังไง",
+    "my": "ဟင်းချိုသည် ဘယ်လိုချည်လဲ၊ ဘယ်လိုဖြေမလဲ။"
+  },
+  "url": "https://nanobotco.github.io/bag-knots/",
+  "stage": "play",
+  "added": "2026-10-04"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "arun-resilience",
+  "no": 66,
+  "group": "sci",
+  "name": {
+    "en": "ARUN Resilience Lab",
+    "th": "อรุณ แล็บเมืองอึด",
+    "my": "အာရုဏ် ခံနိုင်ရည်စမ်းခန်း"
+  },
+  "line": {
+    "en": "Break a city’s power on purpose, then fix it.",
+    "th": "ตัดไฟทั้งเมืองเล่น ๆ แล้วซ่อมคืน",
+    "my": "မြို့မီးကို တမင်ဖြတ်၊ ပြီးရင် ပြန်ပြင်။"
+  },
+  "url": "https://nanobotco.github.io/arun/resilience/",
+  "stage": "play",
+  "added": "2026-11-27"
+}

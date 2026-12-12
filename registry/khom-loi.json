@@ -1,0 +1,24 @@
+{
+  "id": "khom-loi",
+  "no": 52,
+  "group": "north",
+  "name": {
+    "en": "Khom Loi, Drawn",
+    "th": "โคมลอย วาดด้วยคณิต",
+    "my": "မီးပုံးပျံ"
+  },
+  "line": {
+    "en": "Why a lantern flies, and where it lands.",
+    "th": "ทำไมโคมถึงลอย แล้วไปตกที่ไหน",
+    "my": "မီးပုံးဘာလို့ပျံလဲ၊ ဘယ်မှာကျလဲ။"
+  },
+  "url": "https://motdang.net/sites/khom-loi/",
+  "stage": "play",
+  "added": "2026-10-06",
+  "toy": "lanterns",
+  "pin": 5,
+  "shot": {
+    "hide": true,
+    "y": 350
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "p-vs-np",
+  "no": 68,
+  "group": "toy",
+  "name": {
+    "en": "P vs NP: A Ghost Story",
+    "th": "P กับ NP: เรื่องผี",
+    "my": "P နဲ့ NP သရဲဇာတ်လမ်း"
+  },
+  "line": {
+    "en": "The scariest unsolved problem. There is a house.",
+    "th": "โจทย์ที่ยังแก้ไม่ได้ที่น่ากลัวที่สุด มีบ้านผีสิงด้วย",
+    "my": "မဖြေရှင်းနိုင်သေးတဲ့ အကြောက်ဆုံးပုစ္ဆာ။ သရဲအိမ်ပါတယ်။"
+  },
+  "url": "https://nanobotco.github.io/p-vs-np/",
+  "stage": "play",
+  "added": "2026-11-30",
+  "shot": {
+    "y": 3960
+  }
+}

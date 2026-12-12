@@ -1,0 +1,19 @@
+{
+  "id": "ask-motdang",
+  "no": 13,
+  "group": "tool",
+  "name": {
+    "en": "Ask Mot Dang",
+    "th": "ถามมดแดง",
+    "my": "မိုးဒန်ကို မေး"
+  },
+  "line": {
+    "en": "An ant who knows Chiang Mai.",
+    "th": "อยากรู้เรื่องเชียงใหม่ ถามมด",
+    "my": "ချင်းမိုင်အကြောင်း ပုရွက်ဆိတ်ကို မေးပါ။"
+  },
+  "url": "https://ask.motdang.net/",
+  "stage": "play",
+  "added": "2026-09-18",
+  "embed": false
+}

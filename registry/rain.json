@@ -1,0 +1,20 @@
+{
+  "id": "rain",
+  "no": 33,
+  "group": "tool",
+  "name": {
+    "en": "Rain in Chiang Mai",
+    "th": "ฝนเชียงใหม่",
+    "my": "ချင်းမိုင်မိုး"
+  },
+  "line": {
+    "en": "Will the laundry live?",
+    "th": "ผ้าที่ตากไว้รอดไหม",
+    "my": "လှန်းထားတဲ့အဝတ် စိုမလား။"
+  },
+  "url": "https://nanobotco.github.io/rain-chiang-mai/",
+  "stage": "play",
+  "added": "2026-09-29",
+  "toy": "rain",
+  "pin": 8
+}

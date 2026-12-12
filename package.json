@@ -1,0 +1,1 @@
+{"name":"motdang-labs","private":true,"type":"module","scripts":{"build":"python3 tools/labs.py build","test":"node test/live.mjs"},"dependencies":{"playwright-core":"^1.56.0"}}

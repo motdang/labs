@@ -1,0 +1,9 @@
+{
+  "site": "https://motdang.net/labs/",
+  "group": {
+    "email": "motdang-labs@googlegroups.com",
+    "url": "https://groups.google.com/g/motdang-labs",
+    "live": false
+  },
+  "source": "https://github.com/motdang/labs"
+}

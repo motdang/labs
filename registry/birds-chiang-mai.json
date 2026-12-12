@@ -1,0 +1,18 @@
+{
+  "id": "birds-chiang-mai",
+  "no": 37,
+  "group": "north",
+  "name": {
+    "en": "Birds of Chiang Mai",
+    "th": "นกเชียงใหม่",
+    "my": "ချင်းမိုင်ငှက်များ"
+  },
+  "line": {
+    "en": "23 birds under tonight’s sky. They sing.",
+    "th": "นก 23 ชนิดใต้ฟ้าคืนนี้ ร้องเพลงได้",
+    "my": "ဒီညကောင်းကင်အောက်က ငှက် ၂၃ မျိုး။ သီချင်းဆိုတယ်။"
+  },
+  "url": "https://nanobotco.github.io/birds-chiang-mai/",
+  "stage": "play",
+  "added": "2026-10-02"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "samching",
+  "no": 5,
+  "group": "toy",
+  "name": {
+    "en": "Sam Ching",
+    "th": "สามชิ่ง",
+    "my": "သုံးနံရံ ဘိလိယက်"
+  },
+  "line": {
+    "en": "Three-cushion billiards. No pockets, no excuses.",
+    "th": "บิลเลียดสามชิ่ง ไม่มีหลุม ไม่มีข้ออ้าง",
+    "my": "နံရံသုံးခါထိရမယ့် ဘိလိယက်။ အပေါက်မရှိ၊ ဆင်ခြေမရှိ။"
+  },
+  "url": "https://samching.nanobotco.workers.dev/",
+  "stage": "play",
+  "added": "2026-07-26",
+  "toy": "samching",
+  "pin": 2
+}

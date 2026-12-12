@@ -1,0 +1,24 @@
+{
+  "id": "wiankhwa",
+  "no": 11,
+  "group": "tool",
+  "name": {
+    "en": "Wian Khwa",
+    "th": "เวียนขวา",
+    "my": "ဝီယန်းခွာ"
+  },
+  "line": {
+    "en": "One giant arrow around the old city, for riders.",
+    "th": "ลูกศรยักษ์อันเดียว พาขี่รอบเวียง",
+    "my": "မြို့ဟောင်းပတ်စီးဖို့ မြှားကြီးတစ်ခု။"
+  },
+  "stage": "play",
+  "added": "2026-08-19",
+  "android": {
+    "package": "net.motdang.dash",
+    "play": "none",
+    "apk": "apk/wiankhwa.apk",
+    "version": "1.0",
+    "minsdk": 26
+  }
+}

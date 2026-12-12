@@ -1,0 +1,24 @@
+{
+  "id": "thai-time",
+  "no": 47,
+  "group": "north",
+  "name": {
+    "en": "Telling Time in Thai",
+    "th": "บอกเวลาแบบไทย",
+    "my": "ထိုင်းလို အချိန်ပြောနည်း"
+  },
+  "line": {
+    "en": "At 7 pm it is one o’clock. Sit down.",
+    "th": "หนึ่งทุ่มคือ 19.00 น. ฝรั่งต้องนั่งก่อน",
+    "my": "ညနေ ၇ နာရီက “တစ်ထုမ်”။ အရင်ထိုင်ပါ။"
+  },
+  "url": "https://nanobotco.github.io/thai-time/",
+  "stage": "play",
+  "added": "2026-10-03",
+  "toy": "thaitime",
+  "pin": 9,
+  "shot": {
+    "hide": true,
+    "y": 400
+  }
+}

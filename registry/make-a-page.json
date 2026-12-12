@@ -1,0 +1,19 @@
+{
+  "id": "make-a-page",
+  "no": 61,
+  "group": "tool",
+  "name": {
+    "en": "Your Own Page",
+    "th": "เว็บของคุณเอง",
+    "my": "သင့်ကိုယ်ပိုင် စာမျက်နှာ"
+  },
+  "line": {
+    "en": "A website for your shop before the coffee cools.",
+    "th": "เว็บร้านคุณ เสร็จก่อนกาแฟเย็น",
+    "my": "ကော်ဖီမအေးခင် သင့်ဆိုင်ဝဘ်ဆိုက် ပြီးပြီ။"
+  },
+  "url": "https://sites.motdang.net/",
+  "stage": "play",
+  "added": "2026-10-15",
+  "embed": false
+}
