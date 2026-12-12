@@ -44,7 +44,8 @@ A page that has no address yet goes in `play/<id>/index.html` with `"url": "play
 Every tester is in one Google Group: `motdang-labs@googlegroups.com`. A new app on closed testing:
 
 1. Play Console → the app → Closed testing → Testers → Google Groups → add the address → Save.
-2. In the entry: `"play": "closed"`.
+2. Publishing overview → Submit for review.
+3. In the entry: `"play": "closed"`, with `"open": false` until Google has approved it.
 
 Its page then shows the three steps (key, join, install), and it appears on `/labs/key/`. `"play": "public"` turns that into a plain Google Play button. `labs.json` → `group.live` switches the key on.
 
