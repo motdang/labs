@@ -19,7 +19,7 @@
     "package": "com.nanobotco.thairoots",
     "play": "closed",
     "version": "1.1.0",
-    "open": false,
+    "open": true,
     "since": "2026-12-12",
     "try": {
       "en": "Pull up a word you use every day.",
