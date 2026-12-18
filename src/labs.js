@@ -53,6 +53,7 @@
 
   // invention frame
   var fr = $('.stage iframe')
+  if (fr && location.hash !== '#app' && /^#[\w.~-]{3,80}$/.test(location.hash)) fr.src = fr.getAttribute('src') + location.hash
   if (fr) { var show = function () { fr.classList.add('in') }; fr.addEventListener('load', show); setTimeout(show, 6000) }
   $$('[data-open]').forEach(function (b) { b.onclick = function () { $('#' + b.dataset.open).showModal() } })
   $$('dialog').forEach(function (d) { d.onclick = function (e) { if (e.target === d || e.target.closest('.x')) d.close() } })
