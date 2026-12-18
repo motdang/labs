@@ -1,0 +1,15 @@
+labs-flow-card
+
+A Flow 03 share link's own preview picture, from a Cloudflare Worker on motdang.net/labs/f/*.
+
+  motdang.net/labs/f/<code>       a page with the preview tags; a browser then opens Flow 03 at that plan
+  motdang.net/labs/f/<code>.png   the 1200×630 card for that plan, cached at the edge for a week
+
+  src/flow.mjs     the model and the app's result code. Made by cm-flow-observatory/invention/flow3b/card.py; change the sources there.
+  src/page.mjs     the share page and the address check
+  src/worker.mjs   the Worker: resvg draws the card
+  test.mjs         node test.mjs → codes, tags, and a card for each verdict in out/
+
+  cfdeploy .       deploy
+
+Fonts in fonts/ are Prompt, from Google Fonts under the SIL Open Font License 1.1 (fonts/OFL.txt). resvg-wasm is MPL-2.0.
