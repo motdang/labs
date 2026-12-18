@@ -1,0 +1,18 @@
+# labs-flow-card — a Flow 03 share link's own preview picture.
+#   motdang.net/labs/f/<code>       a page with the preview tags, which then opens Flow 03 at that plan
+#   motdang.net/labs/f/<code>.png   the 1200×630 card for that plan
+# src/flow.mjs is made by cm-flow-observatory/invention/flow3b/card.py. Deploy: cfdeploy .
+name = "labs-flow-card"
+main = "src/worker.mjs"
+compatibility_date = "2026-07-01"
+workers_dev = false
+preview_urls = false
+
+rules = [{ type = "Data", globs = ["**/*.ttf"], fallthrough = false }]
+
+[[routes]]
+pattern = "motdang.net/labs/f/*"
+zone_name = "motdang.net"
+
+[observability]
+enabled = true

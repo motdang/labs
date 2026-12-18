@@ -1,0 +1,1 @@
+{"name":"labs-flow-card","private":true,"type":"module","scripts":{"test":"node test.mjs"},"dependencies":{"@resvg/resvg-wasm":"^2.6.2"}}
