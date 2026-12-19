@@ -6,19 +6,19 @@ This file is for AI agents and scripts. People use the page: https://motdang.net
 
 ## What you can do
 
-- Score a timing plan without a browser: run model.mjs (below).
+- Score a timing plan without a browser: run model.js (below).
 - Hand a person a link that opens the page at your plan, where they see the map, the faces and the result.
 - Use counts a person gives you in place of the model's guesses.
 - Pass a plan to another agent as its code. A code is the whole state; the same code gives the same result everywhere.
 
 ## Run the model
 
-One JavaScript module, no dependencies: https://motdang.net/labs/play/flow-03/model.mjs
+One JavaScript module, no dependencies: https://motdang.net/labs/play/flow-03/model.js
 
-    import { solve } from 'https://motdang.net/labs/play/flow-03/model.mjs'
+    import { solve } from 'https://motdang.net/labs/play/flow-03/model.js'
     const r = solve('0-0-4-42-0-58.58.58.46.79')
 
-In Node, download the file first and import it from disk.
+In Node, download the file first, save it as model.mjs and import it from disk.
 
 solve(code) returns null for a code it cannot read or a road that never clears, or else an object with: code, link, hoursSaved (person-hours of waiting against the reference timing; positive is saved), verdict (fixed · moved-the-queue · worse · no-change), meanWaitSeconds { mainRoad, sideRoad, walking } each as [reference, plan], tripsWaitedLonger, trips, timing { green, startsAfterA, cycle }, counts.
 

@@ -7,7 +7,6 @@
 <meta property="og:image" content="https://motdang.net/labs/c/flow-03.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Flow 03: a map of three traffic lights on Huay Kaew Road, Chiang Mai"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Notes for AI agents and scripts">
-<link rel="modulepreload" href="model.mjs">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Flow 03","applicationCategory":"Simulation","operatingSystem":"Any","url":"https://motdang.net/labs/flow-03/","inLanguage":["th","en"],"description":"A model of three traffic lights on a Chiang Mai corridor. Retime them and see who waits longer. Traffic volumes and signal timings are assumed, not measured.","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Nan Peacock"},"subjectOf":{"@type":"TechArticle","name":"Notes for AI agents and scripts","url":"https://motdang.net/labs/play/flow-03/llms.txt"}}</script>
 <style>
 *{box-sizing:border-box}
@@ -110,7 +109,7 @@ article{max-width:420px;margin:auto}
 #old{width:100%;height:88vh;border:0}
 @media(min-width:780px){section{display:grid;grid-template-columns:1fr 1fr;grid-gap:28px}h1{font-size:27px}}
 </style>
-<noscript><p>Flow 03 is a model of three traffic lights on a Chiang Mai corridor: retime them and see who waits longer. It needs JavaScript to run in a browser. AI agents and scripts: read <a href="llms.txt">llms.txt</a> and run <a href="model.mjs">model.mjs</a>.</p></noscript><main><header><b>≋ FLOW / 03</b><div><button id=lab></button> <button id=lang></button></div></header>
+<noscript><p>Flow 03 is a model of three traffic lights on a Chiang Mai corridor: retime them and see who waits longer. It needs JavaScript to run in a browser. AI agents and scripts: read <a href="llms.txt">llms.txt</a> and run <a href="model.js">model.js</a>.</p></noscript><main><header><b>≋ FLOW / 03</b><div><button id=lab></button> <button id=lang></button></div></header>
 <div id=app><div id=dare hidden></div><section><div>
 <div class=row><select id=site aria-label="Corridor"></select><select id=event aria-label="Test"></select></div>
 <nav id=views></nav>
@@ -372,7 +371,7 @@ function ask(){let n=net[site],d=custom?custom.v.concat(custom.d):guess(),w=wait
  'Give up to three proposals. For each: the five numbers, one sentence a resident would follow, who is likely to wait longer, and this link with your numbers in place (greens as two digits):'+L+
  'https://motdang.net/labs/flow-03/#'+[site,ev,4,seed,th].join('-')+'-gA.gB.gC.offB.offC'+dkey()+L+
  'Example: https://motdang.net/labs/flow-03/#'+[site,ev,4,seed,th].join('-')+'-58.58.58.46.79'+dkey()+L+L+
- 'If you can run JavaScript, score a code before you suggest it: import { solve } from "https://motdang.net/labs/play/flow-03/model.mjs" and call solve("'+[site,ev,4,seed,th].join('-')+'-58.58.58.46.79'+dkey()+'"). Notes for agents: https://motdang.net/labs/play/flow-03/llms.txt'+L+
+ 'If you can run JavaScript, score a code before you suggest it: import { solve } from "https://motdang.net/labs/play/flow-03/model.js" and call solve("'+[site,ev,4,seed,th].join('-')+'-58.58.58.46.79'+dkey()+'"). Notes for agents: https://motdang.net/labs/play/flow-03/llms.txt'+L+
  'If you cannot run it, say that your numbers are untested; the person will open the link and the page will score them.'+(th?L+'Answer in Thai.':'')}
 function invite(){
  set('inviteh',T('Come and improve it','มาช่วยกันทำให้ดีขึ้น'));
@@ -387,7 +386,7 @@ function invite(){
  set('aihelp',T('Paste this into any AI assistant. It describes this road, this test and the plan on screen, and asks for better timings as links that open here.','วางข้อความนี้ใน AI ตัวไหนก็ได้ ข้อความบอกถนน กรณีทดสอบ และแผนบนจอ แล้วขอจังหวะไฟที่ดีกว่าเป็นลิงก์ที่เปิดกลับมาที่นี่'));
  if(ready&&panel==='pai')$('aiprompt').value=ask();
  set('aicopy',T('Copy the prompt','คัดลอกคำสั่ง'));set('aishare',T('Send to an app ↗','ส่งไปที่แอป ↗'));set('aipaste',T('Paste the AI\'s code or link','วางรหัสหรือลิงก์จาก AI'));
- $('prun').innerHTML='<p>'+T('The whole model is one JavaScript file. A person, a script or an AI agent can run it, score any timing, and send back a link.','โมเดลทั้งหมดอยู่ในไฟล์ JavaScript ไฟล์เดียว คน สคริปต์ หรือ AI รันได้ ให้คะแนนจังหวะไฟ แล้วส่งลิงก์กลับมา')+'</p><p><a href="model.mjs" target="_blank" rel="noopener">model.mjs</a> · <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a> — '+T('notes for AI agents and scripts','บันทึกสำหรับ AI และสคริปต์')+'</p><p>'+T('In this page\'s console: flow03.result() and flow03.open(code).','ในคอนโซลของหน้านี้: flow03.result() และ flow03.open(code)')+'</p>';
+ $('prun').innerHTML='<p>'+T('The whole model is one JavaScript file. A person, a script or an AI agent can run it, score any timing, and send back a link.','โมเดลทั้งหมดอยู่ในไฟล์ JavaScript ไฟล์เดียว คน สคริปต์ หรือ AI รันได้ ให้คะแนนจังหวะไฟ แล้วส่งลิงก์กลับมา')+'</p><p><a href="model.js" target="_blank" rel="noopener">model.js</a> · <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a> — '+T('notes for AI agents and scripts','บันทึกสำหรับ AI และสคริปต์')+'</p><p>'+T('In this page\'s console: flow03.result() and flow03.open(code).','ในคอนโซลของหน้านี้: flow03.result() และ flow03.open(code)')+'</p>';
  let n=$('datanote');if(n){n.hidden=!custom;set('datanote',custom?T('Your counts: ','ตัวเลขของคุณ: ')+custom.v.join(' / ')+T(' an hour',' ต่อชั่วโมง'):'')}
  try{let h=document.documentElement,q=result();h.dataset.flowCode=q.code;h.dataset.flowHoursSaved=q.hoursSaved;h.dataset.flowVerdict=q.verdict}catch(e){}
 }
@@ -403,7 +402,7 @@ $('aicopy').onclick=()=>{$('aiprompt').select();document.execCommand('copy');set
 $('aishare').onclick=()=>{if(navigator.share)navigator.share({text:$('aiprompt').value}).catch(()=>{});else $('aicopy').onclick()};
 $('aipaste').onclick=()=>$('key').onclick();
 $('datanote').onclick=()=>{panel='pdata';invite();$('pdata').scrollIntoView&&$('pdata').scrollIntoView()};
-window.flow03={result,open(c){let h='#'+String(c).trim().split('#').pop();if(!CODE.test(h))return false;if(location.hash===h)load();else location.hash=h;return true},notes:'llms.txt',model:'model.mjs'};
+window.flow03={result,open(c){let h='#'+String(c).trim().split('#').pop();if(!CODE.test(h))return false;if(location.hash===h)load();else location.hash=h;return true},notes:'llms.txt',model:'model.js'};
 function load(){
  if(CODE.test(location.hash)){let c=/^#c-/.test(location.hash),x=location.hash.slice(c?3:1).split('-');if(c)dare={pending:true};let dd=x.filter(y=>y[0]==='d')[0];x=x.filter(y=>y[0]!=='d');setData(dd?dd.slice(1).split('.'):null);[site,ev,goal,seed,th]=x.slice(0,5).map(Number);
   if(x[5]){let m=x[5].split('.').map(Number);mine=[0,1,2].map(i=>Math.min(72,Math.max(36,m[i]))).concat([3,4].map(i=>Math.min(109,m[i])))}else if(goal===4)goal=0}
