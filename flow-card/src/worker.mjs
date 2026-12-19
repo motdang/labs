@@ -3,6 +3,9 @@ import { initWasm, Resvg } from '@resvg/resvg-wasm'
 import wasm from '@resvg/resvg-wasm/index_bg.wasm'
 import { solve, wide } from './flow.mjs'
 import { parse, page, HOME } from './page.mjs'
+import { read, post } from './board.mjs'
+
+const J = { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' }
 import f1 from '../fonts/Prompt-ExtraBold.ttf'
 import f2 from '../fonts/Prompt-SemiBold.ttf'
 import f3 from '../fonts/Prompt-Regular.ttf'
@@ -13,6 +16,25 @@ let ready = null
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url), p = parse(url.pathname)
+    // the leaderboard: GET /labs/f/board/<site>-<test>.json, POST /labs/f/board
+    if (url.pathname.startsWith('/labs/f/board')) {
+      if (request.method === 'OPTIONS') return new Response(null, { headers: { ...J, 'access-control-allow-methods': 'GET, POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' } })
+      try {
+        const m = /^\/labs\/f\/board\/([0-3])-([0-5])\.json$/.exec(url.pathname)
+        if (request.method === 'GET' && m) return new Response(JSON.stringify(await read(env.BOARD, +m[1], +m[2])), { headers: { ...J, 'cache-control': 'public, max-age=20' } })
+        if (request.method === 'POST' && url.pathname === '/labs/f/board') {
+          if (Number(request.headers.get('content-length') || 0) > 500) return new Response('{"ok":false,"why":"input"}', { status: 413, headers: J })
+          let b = null
+          try { b = await request.json() } catch {}
+          const r = await post(env.BOARD, b)
+          return new Response(JSON.stringify(r), { status: r.ok || r.why !== 'input' ? 200 : 400, headers: J })
+        }
+      } catch (e) {
+        console.error('board', String(e?.stack || e))
+        return new Response('{"ok":false,"why":"server"}', { status: 500, headers: J })
+      }
+      return new Response('{"ok":false,"why":"input"}', { status: 404, headers: J })
+    }
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('', { status: 405 })
     if (!p) return Response.redirect(HOME, 302)
     if (p.json) {
