@@ -4,10 +4,10 @@ import { solve } from './flow.mjs'
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 export const HOME = 'https://motdang.net/labs/flow-03/'
 
-/** /labs/f/<code>[.png] → { code, png } or null */
+/** /labs/f/<code>[.png|.json] → { code, png, json } or null */
 export function parse(pathname) {
-  const m = /^\/labs\/f\/([0-9.-]{9,40})(\.png)?$/.exec(pathname)
-  return m ? { code: m[1], png: !!m[2] } : null
+  const m = /^\/labs\/f\/([0-9d.-]{9,70}?)(\.png|\.json)?$/.exec(pathname)
+  return m ? { code: m[1], png: m[2] === '.png', json: m[2] === '.json' } : null
 }
 
 export function page(code) {

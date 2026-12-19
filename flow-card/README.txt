@@ -4,6 +4,7 @@ A Flow 03 share link's own preview picture, from a Cloudflare Worker on motdang.
 
   motdang.net/labs/f/<code>       a page with the preview tags; a browser then opens Flow 03 at that plan
   motdang.net/labs/f/<code>.png   the 1200×630 card for that plan, cached at the edge for a week
+  motdang.net/labs/f/<code>.json  the result for that code, for scripts and AI agents (add it to play/flow-03/llms.txt once this is deployed)
 
   src/flow.mjs     the model and the app's result code. Made by cm-flow-observatory/invention/flow3b/card.py; change the sources there.
   src/page.mjs     the share page and the address check

@@ -1,0 +1,57 @@
+# Flow 03 · Chiang Mai
+
+> A model of three traffic lights on one corridor in Chiang Mai, Thailand. Retime the lights and see who waits longer: people on the main road, on the side road, or on foot. Traffic volumes and signal timings are assumed, not measured. It is not for signal control.
+
+This file is for AI agents and scripts. People use the page: https://motdang.net/labs/flow-03/
+
+## What you can do
+
+- Score a timing plan without a browser: run model.mjs (below).
+- Hand a person a link that opens the page at your plan, where they see the map, the faces and the result.
+- Use counts a person gives you in place of the model's guesses.
+- Pass a plan to another agent as its code. A code is the whole state; the same code gives the same result everywhere.
+
+## Run the model
+
+One JavaScript module, no dependencies: https://motdang.net/labs/play/flow-03/model.mjs
+
+    import { solve } from 'https://motdang.net/labs/play/flow-03/model.mjs'
+    const r = solve('0-0-4-42-0-58.58.58.46.79')
+
+In Node, download the file first and import it from disk.
+
+solve(code) returns null for a code it cannot read or a road that never clears, or else an object with: code, link, hoursSaved (person-hours of waiting against the reference timing; positive is saved), verdict (fixed · moved-the-queue · worse · no-change), meanWaitSeconds { mainRoad, sideRoad, walking } each as [reference, plan], tripsWaitedLonger, trips, timing { green, startsAfterA, cycle }, counts.
+
+A run takes a few milliseconds for My timing and the ideas, and about 0.1 s for goals 0 to 2, which search 19 preset plans.
+
+## The code
+
+    site-test-goal-seed-lang[-gA.gB.gC.offB.offC][-dMAIN.SIDE.WALK.AB.BC]
+
+- site: 0 MAYA · Huay Kaew, 1 Ruamchok, 2 Mahidol · Wua Lai, 3 north-east moat.
+- test: 0 Rush, 1 Rain, 2 Crowds, 3 Blocked exit, 4 Extra traffic, 5 Off-peak.
+- goal: 0 Save time, 1 Guard groups, 2 Worst wait (the model picks from 19 presets), 3 A only, 4 My timing (needs the five numbers), 5 Green wave, 6 Shorter turns (80 s cycle), 7 More main-road green, 8 Walk twice, 9 Bridge, no crossing.
+- seed: 1 to 9 digits. It fixes the random arrivals. Compare plans on one seed, then check your best on others.
+- lang: 0 English, 1 Thai. It changes words only.
+- My timing: gA, gB, gC are main-road green seconds at stops A, B, C, two digits each, even, 36 to 72. offB and offC are seconds from A's green to B's and C's, 0 to 109.
+- Own counts (optional): vehicles an hour on the main road at A (100 to 2400), vehicles an hour on the side road at each stop (0 to 1500), walkers an hour at A (0 to 3000), then metres A to B and B to C (60 to 1500).
+
+## The model in brief
+
+Three stops, A to B to C, one direction. Each stop repeats a 110 s cycle: main-road green g, 5 s clearance, side-road green 82 − g, 5 s, walk 14 s, 4 s. Reference timing is g = 52 at each stop, with B 17 s and C 47 s after A. Arrivals come for 30 minutes, then the run goes on until every trip clears. Vehicles drive at 9 m/s (6 in rain). A link stores one vehicle per 7 m; a full link blocks the stop behind it. 40% of vehicles are scooters. A car counts as 1.35 people, a scooter 1.1, a walker 1.
+
+A group's face frowns when its mean wait rises by both 3 s and 10%. "fixed" means hours saved and no frown. "moved-the-queue" means hours saved and a frown.
+
+## Links
+
+- Open the page at a code: https://motdang.net/labs/flow-03/#CODE
+- Open it as a challenge, with a banner asking the visitor to beat that plan: https://motdang.net/labs/flow-03/#c-CODE
+- In the page's console: flow03.result() gives the result on screen as an object; flow03.open(code) loads a code. The html element carries data-flow-code, data-flow-hours-saved and data-flow-verdict.
+
+## When you report a result
+
+Say it is a model with assumed traffic, unless the person supplied the counts, and then say the timings are still assumed. Say which group waits longer. A plan tuned to one seed or one test can lose on another: check Rain and Off-peak before you call a plan better. The model has no turning traffic, no other streets and no safety measure.
+
+## What would improve it
+
+Counts from the street: vehicles an hour on the main and side roads, walkers an hour at the crossing, and the real green times. The page has a tap counter for this under "Bring your counts". A plan that scores "fixed" on several tests and seeds is worth sending on, to a person or to another agent, as its link.
