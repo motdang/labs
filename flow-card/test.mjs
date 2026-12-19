@@ -17,6 +17,12 @@ ok(solve('0-0-4-42-0').code === '0-0-0-42-0', 'My timing with no numbers falls b
 const same = solve('0-0-4-42-0-52.52.52.17.47')
 ok(Math.abs(same.gain) < 1e-9 && same.v === 3, 'reference numbers give no change')
 
+const own = solve('0-0-5-42-0-d1660.590.700.411.296'), plain = solve('0-0-5-42-0')
+ok(own && own.code === '0-0-5-42-0-d1660.590.700.411.296' && own.counts.v[0] === 1660, 'own counts ride in the code')
+ok(Math.abs(own.hoursSaved - plain.hoursSaved) < 6, 'the model\'s own guesses as counts land near the plain result: ' + own.hoursSaved + ' / ' + plain.hoursSaved)
+ok(plain.counts === null && solve('0-0-5-42-0').hoursSaved === plain.hoursSaved, 'own counts do not leak into the next code')
+ok(parse('/labs/f/0-0-5-42-0-d1660.590.700.411.296.json').json && parse('/labs/f/0-0-5-42-0.json').code === '0-0-5-42-0', 'parse json')
+ok(solve('0-0-4-42-0-58.58.58.46.79-d2400.1500.3000.60.60') !== undefined, 'heavy counts answer or give null, no throw')
 const seen = new Set()
 let slow = 0
 for (const code of ['0-0-5-42-0', '0-0-5-42-1', '0-0-7-42-1', '0-0-3-42-0', '0-0-0-42-0', '0-0-4-42-0-52.52.52.17.47', '1-1-6-7-1', '2-5-9-123456789-0', '3-2-1-42-1', '0-2-9-42-0']) {

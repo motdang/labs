@@ -1,4 +1,4 @@
-// worker.mjs — motdang.net/labs/f/<code>: the share page, and <code>.png: its card, drawn by resvg and kept in the edge cache.
+// worker.mjs — motdang.net/labs/f/<code>: the share page; <code>.png: its card, drawn by resvg and cached at the edge; <code>.json: the result, for scripts.
 import { initWasm, Resvg } from '@resvg/resvg-wasm'
 import wasm from '@resvg/resvg-wasm/index_bg.wasm'
 import { solve, wide } from './flow.mjs'
@@ -15,6 +15,12 @@ export default {
     const url = new URL(request.url), p = parse(url.pathname)
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('', { status: 405 })
     if (!p) return Response.redirect(HOME, 302)
+    if (p.json) {
+      const s = solve(p.code)
+      if (!s) return new Response('{"error":"code"}', { status: 404, headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*' } })
+      const { th, v, gain, text, stamp, hook, ...out } = s
+      return new Response(JSON.stringify({ ...out, card: 'https://motdang.net/labs/f/' + s.code + '.png', notes: 'https://motdang.net/labs/play/flow-03/llms.txt' }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=86400', 'access-control-allow-origin': '*' } })
+    }
     if (!p.png) {
       const html = page(p.code)
       return html ? new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=3600' } }) : Response.redirect(HOME, 302)
