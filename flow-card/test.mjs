@@ -4,6 +4,7 @@ import { createRequire } from 'node:module'
 import { initWasm, Resvg } from '@resvg/resvg-wasm'
 import { solve, wide } from './src/flow.mjs'
 import { parse, page } from './src/page.mjs'
+import { read, post, plan, score } from './src/board.mjs'
 
 const ok = (c, m) => { if (!c) { console.error('FAIL', m); process.exitCode = 1 } }
 await initWasm(readFileSync(createRequire(import.meta.url).resolve('@resvg/resvg-wasm/index_bg.wasm')))
@@ -23,6 +24,21 @@ ok(Math.abs(own.hoursSaved - plain.hoursSaved) < 6, 'the model\'s own guesses as
 ok(plain.counts === null && solve('0-0-5-42-0').hoursSaved === plain.hoursSaved, 'own counts do not leak into the next code')
 ok(parse('/labs/f/0-0-5-42-0-d1660.590.700.411.296.json').json && parse('/labs/f/0-0-5-42-0.json').code === '0-0-5-42-0', 'parse json')
 ok(solve('0-0-4-42-0-58.58.58.46.79-d2400.1500.3000.60.60') !== undefined, 'heavy counts answer or give null, no throw')
+// the leaderboard, on a stand-in store
+const store = new Map(), kv = { get: async (k) => store.get(k) ?? null, put: async (k, v) => { store.set(k, v) } }
+ok(plan([58, 58, 58, 46, 79]) === '58.58.58.46.79' && plan([52, 52, 52, 0, 7]) === '52.52.52.0.7', 'plan text')
+for (const bad of [[57, 58, 58, 46, 79], [58, 58, 58, 46], [58, 58, 74, 0, 0], [58, 58, 58, 110, 0], ['58', 58, 58, 0, 0]]) ok(plan(bad) === null, 'refuse plan ' + bad)
+const b0 = await read(kv, 0, 0)
+ok(b0.top.length === 0 && b0.house.length === 5 && b0.house[0].score > 0, 'empty board with the five ideas')
+ok((await post(kv, { site: 0, test: 0, plan: [58, 58, 58, 46, 79], face: 99, number: 1 })).why === 'input', 'refuse a face out of range')
+ok((await post(kv, { site: 0, test: 0, plan: [72, 72, 72, 0, 0], face: 1, number: 1 })).ok === false, 'a plan that frowns or loses stays off')
+const wave = [52, 52, 52, 47, 73], p1 = await post(kv, { site: 0, test: 0, plan: wave, face: 3, number: 42 }, 1000)
+ok(p1.ok && p1.rank === 1 && p1.first && Math.abs(p1.score - b0.house[0].score) < 0.01, 'green wave as My timing scores as the idea does: ' + p1.score + ' / ' + b0.house[0].score)
+const p2 = await post(kv, { site: 0, test: 0, plan: wave, face: 5, number: 7 }, 2000)
+ok(p2.ok && !p2.first && p2.top.length === 1 && p2.top[0].a === 3, 'the first to post a timing keeps it')
+ok(score(0, 0, 4, '52.52.52.47.73').clean === true, 'score is steady')
+console.log('board ok', JSON.stringify(p1.top), b0.house.map((x) => x.score + (x.clean ? '' : '*')).join(' '))
+
 const seen = new Set()
 let slow = 0
 for (const code of ['0-0-5-42-0', '0-0-5-42-1', '0-0-7-42-1', '0-0-3-42-0', '0-0-0-42-0', '0-0-4-42-0-52.52.52.17.47', '1-1-6-7-1', '2-5-9-123456789-0', '3-2-1-42-1', '0-2-9-42-0']) {
