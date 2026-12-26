@@ -1,0 +1,29 @@
+{
+  "id": "lacunamancy",
+  "no": 93,
+  "added": "2026-12-26",
+  "group": "sci",
+  "name": {
+    "en": "Lacunamancy",
+    "th": "ลาคูนาแมนซี",
+    "my": "လာကူနာမန်စီ"
+  },
+  "line": {
+    "en": "Three words make a circle. Read the gaps.",
+    "th": "สามคำวาดเป็นวงกลม แล้วอ่านช่องว่าง",
+    "my": "စကားလုံးသုံးလုံးက စက်ဝိုင်းတစ်ခု ဖြစ်တယ်။ ကွက်လပ်ကို ဖတ်ကြည့်။"
+  },
+  "note": {
+    "en": "The dictionary is a 34 MB download.",
+    "th": "พจนานุกรมต้องโหลด 34 MB",
+    "my": "အဘိဓာန်က 34 MB ဒေါင်းလုဒ်လုပ်ရတယ်။"
+  },
+  "shot": {
+    "y": 918,
+    "wait": 9000
+  },
+  "licence": "CC BY 4.0",
+  "repo": "lacunamancy",
+  "stage": "play",
+  "url": "https://nanobotco.github.io/lacunamancy/"
+}
